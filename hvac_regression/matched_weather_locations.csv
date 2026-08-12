@@ -1,0 +1,1093 @@
+In.Weather File City,In.Weather File 2018,In.Weather File Latitude,In.Weather File Longitude,type,matches
+Mobile Downtown,USA_AL_Mobile.Downtown.722235_2018.epw,30.63,-88.07,residential,72223513838.csv
+Mobile Bates Field,USA_AL_Mobile.Bates.Field.722230_2018.epw,30.69,-88.25,residential,72223013894.csv
+Maxwell Afb,USA_AL_Maxwell.Afb.722265_2018.epw,32.38,-86.36,residential,72226513821.csv
+Dothan Rgnl,USA_AL_Dothan.Rgnl.722268_2018.epw,31.32,-85.45,residential,72226813839.csv
+Centreville,USA_AL_Centreville.722290_2018.epw,32.9,-87.25,residential,72228693806.csv
+Birmingham Muni,USA_AL_Birmingham.Muni.722280_2018.epw,33.56,-86.75,residential,72228013876.csv
+Middleton Fld,USA_AL_Middleton.Fld.722276_2018.epw,31.42,-87.04,residential,72227653820.csv
+Anniston Metropolit,USA_AL_Anniston.Metropolit.722287_2018.epw,33.59,-85.86,residential,72228713871.csv
+Columbus Metropolit,USA_GA_Columbus.Metropolit.722255_2018.epw,32.52,-84.94,residential,72225593842.csv
+Gadsden Muni,USA_AL_Gadsden.Muni.722285_2018.epw,33.97,-86.08,residential,72228503896.csv
+Birmingham,USA_AL_Birmingham.722300_2018.epw,33.18,-86.78,residential,72230053864.csv
+Meridian Key Field,USA_MS_Meridian.Key.Field.722340_2018.epw,32.33,-88.75,residential,72234013865.csv
+Cairns Aaf,USA_AL_Cairns.Aaf.722269_2018.epw,31.28,-85.71,residential,72226903850.csv
+Northwest Alabama R,USA_AL_Northwest.Alabama.R.723235_2018.epw,34.75,-87.61,residential,72323513896.csv
+Montgomery Dannelly,USA_AL_Montgomery.Dannelly.722260_2018.epw,32.3,-86.39,residential,72226013895.csv
+Huntsville Madison,USA_AL_Huntsville.Madison.723230_2018.epw,34.64,-86.79,residential,72323003856.csv
+Tuscaloosa Rgnl,USA_AL_Tuscaloosa.Rgnl.722286_2018.epw,33.21,-87.62,residential,72228693806.csv
+Columbus Afb,USA_MS_Columbus.Afb.723306_2018.epw,33.64,-88.44,residential,72330613825.csv
+Pryor Fld Rgnl,USA_AL_Pryor.Fld.Rgnl.722279_2018.epw,34.65,-86.95,residential,72227953852.csv
+Fort Benning,USA_GA_Fort.Benning.722250_2018.epw,32.33,-85,residential,72225013829.csv
+Meridian Nas,USA_MS_Meridian.Nas.722345_2018.epw,32.55,-88.57,residential,72234503866.csv
+Stuttgart Muni,USA_AR_Stuttgart.Muni.723416_2018.epw,34.6,-91.57,residential,72341613925.csv
+Monticello Muni,USA_AR_Monticello.Muni.723424_2018.epw,33.64,-91.75,residential,72017553919.csv
+South Arkansas Rgnl,USA_AR_South.Arkansas.Rgnl.723419_2018.epw,33.22,-92.81,residential,72341993992.csv
+Memorial Fld,USA_AR_Memorial.Fld.723415_2018.epw,34.48,-93.1,residential,72341503962.csv
+Walnut Ridge Rgnl,USA_AR_Walnut.Ridge.Rgnl.723406_2018.epw,36.13,-90.93,residential,72340693991.csv
+Batesville Rgnl,USA_AR_Batesville.Rgnl.723448_2018.epw,35.73,-91.64,residential,72344853934.csv
+Grider Fld,USA_AR_Grider.Fld.723417_2018.epw,34.18,-91.94,residential,72341793988.csv
+Russellville Rgnl,USA_AR_Russellville.Rgnl.723429_2018.epw,35.26,-93.1,residential,72342953920.csv
+Jonesboro Muni,USA_AR_Jonesboro.Muni.723407_2018.epw,35.83,-90.65,residential,72340703953.csv
+Fort Smith Muni,USA_AR_Fort.Smith.Muni.723440_2018.epw,35.33,-94.37,residential,72344013964.csv
+Memphis Intl Arpt,USA_TN_Memphis.Intl.Arpt.723340_2018.epw,35.06,-89.99,residential,72334013893.csv
+Little Rock Afb,USA_AR_Little.Rock.Afb.723405_2018.epw,34.92,-92.15,residential,72340503930.csv
+Texarkana Rgnl Webb,USA_AR_Texarkana.Rgnl.Webb.723418_2018.epw,33.45,-94.01,residential,72341813977.csv
+J L Helms Sevier Co,USA_AR_J.L.Helms.Sevier.Co.743312_2018.epw,34.05,-94.4,residential,74331253925.csv
+Millington Muni Arp,USA_TN_Millington.Muni.Arp.723284_2018.epw,35.35,-89.87,residential,72334013893.csv
+Mount Ida,USA_AR_Mount.Ida.723435_2018.epw,34.55,-93.58,residential,72343553921.csv
+Little Rock Adams F,USA_AR_Little.Rock.Adams.F.723400_2018.epw,34.83,-92.25,residential,72340503930.csv
+Ozark Rgnl,USA_AR_Ozark.Rgnl.723439_2018.epw,36.37,-92.47,residential,72343953918.csv
+Bentonville Muni Tha,USA_AR_Bentonville.Muni.Tha.723444_2018.epw,36.35,-94.22,residential,72344403978.csv
+Boone Co,USA_AR_Boone.Co.723446_2018.epw,36.26,-93.16,residential,72345013971.csv
+West Plains Muni,USA_MO_West.Plains.Muni.723484_2018.epw,36.88,-91.9,residential,72348453901.csv
+Drake Fld,USA_AR_Drake.Fld.723445_2018.epw,36.01,-94.17,residential,72344593993.csv
+Blythe,USA_CA_Blythe.747188_2018.epw,33.62,-114.72,residential,74718823158.csv
+Phoenix Sky Harbor,USA_AZ_Phoenix.Sky.Harbor.722780_2018.epw,33.44,-111.99,residential,72278023183.csv
+Davis Monthan Afb,USA_AZ_Davis.Monthan.Afb.722745_2018.epw,32.17,-110.88,residential,72274523109.csv
+Yuma Intl Airport,USA_AZ_Yuma.Intl.Airport.722800_2018.epw,32.65,-114.6,residential,74003503145.csv
+Bisbee Douglas Intl,USA_AZ_Bisbee.Douglas.Intl.722735_2018.epw,31.47,-109.6,residential,72281353146.csv
+Safford Rgnl,USA_AZ_Safford.Rgnl.722747_2018.epw,32.86,-109.64,residential,72274793084.csv
+Kingman,USA_AZ_Kingman.723700_2018.epw,35.26,-113.94,residential,72370093167.csv
+Nogales Intl,USA_AZ_Nogales.Intl.722728_2018.epw,31.42,-110.85,residential,72272803196.csv
+Ernest A Love Fld,USA_AZ_Ernest.A.Love.Fld.723723_2018.epw,34.65,-112.42,residential,72372323184.csv
+Window Rock,USA_AZ_Window.Rock.722764_2018.epw,35.66,-109.06,residential,72276403029.csv
+Flagstaff Airport,USA_AZ_Flagstaff.Airport.723750_2018.epw,35.14,-111.67,residential,72375003103.csv
+Winslow Aut,USA_AZ_Winslow.Aut.723740_2018.epw,35.02,-110.72,residential,72374023194.csv
+Imperial Co,USA_CA_Imperial.Co.747185_2018.epw,32.83,-115.58,residential,74718503144.csv
+Oroville Muni,USA_CA_Oroville.Muni.745048_2018.epw,39.49,-121.62,residential,74504893210.csv
+Yuba Co,USA_CA_Yuba.Co.724838_2018.epw,39.1,-121.57,residential,72483893205.csv
+Concord Buchanan,USA_CA_Concord.Buchanan.724936_2018.epw,37.99,-122.05,residential,72495593227.csv
+Fresno Air Terminal,USA_CA_Fresno.Air.Terminal.723890_2018.epw,36.78,-119.72,residential,72389093193.csv
+Red Bluff Municipal,USA_CA_Red.Bluff.Municipal.725910_2018.epw,40.15,-122.25,residential,72591024216.csv
+Bakersfield Meadows,USA_CA_Bakersfield.Meadows.723840_2018.epw,35.43,-119.06,residential,72384023155.csv
+Hanford Muni,USA_CA_Hanford.Muni.723898_2018.epw,36.32,-119.63,residential,72389853119.csv
+La Usc Downtown Cam,USA_CA_La.Usc.Downtown.Cam.722874_2018.epw,34.03,-118.3,residential,72287493134.csv
+Madera Muni,USA_CA_Madera.Muni.745046_2018.epw,36.99,-120.11,residential,74504693242.csv
+Merced Muni Macready,USA_CA_Merced.Muni.Macready.724815_2018.epw,37.29,-120.51,residential,72481523257.csv
+El Toro Mcas,USA_CA_El.Toro.Mcas.690140_2018.epw,33.68,-117.73,residential,72297793184.csv
+Blue Canyon Nyack,USA_CA_Blue.Canyon.Nyack.725845_2018.epw,39.29,-120.71,residential,72584523225.csv
+Riverside March Afb,USA_CA_Riverside.March.Afb.722860_2018.epw,33.9,-117.25,residential,72286023119.csv
+Mc Clellan Afld,USA_CA_Mc.Clellan.Afld.724836_2018.epw,38.67,-121.4,residential,72483993225.csv
+Ontario Intl Arpt,USA_CA_Ontario.Intl.Arpt.747040_2018.epw,34.05,-117.57,residential,74704003102.csv
+Miramar Mcas,USA_CA_Miramar.Mcas.722931_2018.epw,32.87,-117.15,residential,72293193107.csv
+Stockton Metropolit,USA_CA_Stockton.Metropolit.724920_2018.epw,37.89,-121.24,residential,72492023237.csv
+Redding Municipal,USA_CA_Redding.Municipal.725920_2018.epw,40.52,-122.31,residential,72592024257.csv
+Fairfield Travis Af,USA_CA_Fairfield.Travis.Af.745160_2018.epw,38.27,-121.95,residential,74516023202.csv
+Modesto City Co Har,USA_CA_Modesto.City.Co.Har.724926_2018.epw,37.63,-120.95,residential,72492623258.csv
+Visalia Muni,USA_CA_Visalia.Muni.723896_2018.epw,36.32,-119.38,residential,72389693144.csv
+Sacramento Intl,USA_CA_Sacramento.Intl.724839_2018.epw,38.7,-121.59,residential,72483993225.csv
+Beale Afb,USA_CA_Beale.Afb.724837_2018.epw,39.14,-121.44,residential,72483793216.csv
+Hayward Air Term,USA_CA_Hayward.Air.Term.724935_2018.epw,37.66,-122.12,residential,72493023230.csv
+Napa Co,USA_CA_Napa.Co.724955_2018.epw,38.21,-122.28,residential,72495593227.csv
+Ukiah Muni,USA_CA_Ukiah.Muni.725905_2018.epw,39.13,-123.2,residential,72590523275.csv
+Salinas Muni,USA_CA_Salinas.Muni.724917_2018.epw,36.66,-121.61,residential,72593023233.csv
+San Francisco Intl,USA_CA_San.Francisco.Intl.724940_2018.epw,37.62,-122.4,residential,72494023234.csv
+San Luis Co Rgnl,USA_CA_San.Luis.Co.Rgnl.722897_2018.epw,35.24,-120.64,residential,72289793206.csv
+Santa Barbara Muni,USA_CA_Santa.Barbara.Muni.723925_2018.epw,34.43,-119.84,residential,72392523190.csv
+Norman Y Mineta San,USA_CA_Norman.Y.Mineta.San.724945_2018.epw,37.36,-121.93,residential,72494523293.csv
+Watsonville Muni,USA_CA_Watsonville.Muni.745058_2018.epw,36.94,-121.79,residential,74505823277.csv
+C M Schulz Sonoma Co,USA_CA_C.M.Schulz.Sonoma.Co.724957_2018.epw,38.51,-122.81,residential,72495723213.csv
+Camarillo,USA_CA_Camarillo.723926_2018.epw,34.22,-119.1,residential,72392623136.csv
+Lake Tahoe,USA_CA_Lake.Tahoe.725847_2018.epw,38.89,-120,residential,72584793230.csv
+Bishop Airport,USA_CA_Bishop.Airport.724800_2018.epw,37.37,-118.36,residential,72480023157.csv
+Jack Mc Namara Fld,USA_CA_Jack.Mc.Namara.Fld.725946_2018.epw,41.78,-124.24,residential,72594624286.csv
+Arcata,USA_CA_Arcata.725945_2018.epw,40.98,-124.11,residential,72594524283.csv
+Alturas Muni,USA_CA_Alturas.Muni.725958_2018.epw,41.48,-120.57,residential,72595894299.csv
+Truckee Tahoe,USA_CA_Truckee.Tahoe.725846_2018.epw,39.32,-120.13,residential,72584793230.csv
+Siskiyou Co,USA_CA_Siskiyou.Co.725955_2018.epw,41.78,-122.47,residential,72595524259.csv
+Springfield Comanche,USA_CO_Springfield.Comanche.724646_2018.epw,37.28,-102.61,residential,72464603028.csv
+Perry Stokes,USA_CO_Perry.Stokes.724645_2018.epw,37.26,-104.34,residential,72464523070.csv
+La Junta Muni,USA_CO_La.Junta.Muni.724635_2018.epw,38.05,-103.53,residential,72463523067.csv
+Buckley Afb,USA_CO_Buckley.Afb.724695_2018.epw,39.7,-104.75,residential,72466693067.csv
+Centennial,USA_CO_Centennial.724666_2018.epw,39.57,-104.85,residential,72466693067.csv
+Kit Carson County,USA_CO_Kit.Carson.County.724689_2018.epw,39.25,-102.28,residential,72468903026.csv
+Montrose Rgnl,USA_CO_Montrose.Rgnl.724765_2018.epw,38.51,-107.9,residential,72476593013.csv
+Denver Internationa,USA_CO_Denver.Internationa.725650_2018.epw,39.83,-104.66,residential,72565003017.csv
+Colorado Springs Mu,USA_CO_Colorado.Springs.Mu.724660_2018.epw,38.81,-104.71,residential,72466093037.csv
+Limon Muni,USA_CO_Limon.Muni.724665_2018.epw,39.19,-103.72,residential,72466593010.csv
+Garfield Co Rgnl,USA_CO_Garfield.Co.Rgnl.725717_2018.epw,39.53,-107.73,residential,72571703016.csv
+Pueblo Memorial Aw,USA_CO_Pueblo.Memorial.Aw.724640_2018.epw,38.29,-104.5,residential,72464093058.csv
+Lamar Muni,USA_CO_Lamar.Muni.724636_2018.epw,38.07,-102.69,residential,72463603013.csv
+Durango La Plata Co,USA_CO_Durango.La.Plata.Co.724625_2018.epw,37.14,-107.76,residential,72462593005.csv
+Greeley Weld Co,USA_CO_Greeley.Weld.Co.724768_2018.epw,40.44,-104.62,residential,72476824051.csv
+Colorado Plains Rgnl,USA_CO_Colorado.Plains.Rgnl.724698_2018.epw,40.17,-103.23,residential,72469824015.csv
+Grand Junction Walk,USA_CO_Grand.Junction.Walk.724760_2018.epw,39.13,-108.54,residential,72476023066.csv
+Cortez Muni,USA_CO_Cortez.Muni.724767_2018.epw,37.3,-108.63,residential,72476793069.csv
+Alamosa Muni Awos,USA_CO_Alamosa.Muni.Awos.724620_2018.epw,37.44,-105.87,residential,72462023061.csv
+Taos Muni Apt Awos,USA_NM_Taos.Muni.Apt.Awos.723663_2018.epw,36.46,-105.67,residential,72366303012.csv
+Eagle Co Rgnl,USA_CO_Eagle.Co.Rgnl.724675_2018.epw,39.64,-106.92,residential,72467693073.csv
+Craig Moffat,USA_CO_Craig.Moffat.725700_2018.epw,40.5,-107.52,residential,72570024046.csv
+Meeker,USA_CO_Meeker.724674_2018.epw,40.05,-107.89,residential,72467494050.csv
+Lake Co,USA_CO_Lake.Co.724673_2018.epw,39.23,-106.32,residential,72467393009.csv
+Gunnison Co Awos,USA_CO_Gunnison.Co.Awos.724677_2018.epw,38.45,-107.03,residential,72467793007.csv
+Laramie Rgnl,USA_WY_Laramie.Rgnl.725645_2018.epw,41.31,-105.67,residential,72564524022.csv
+Aspen Pitkin Co Sard,USA_CO_Aspen.Pitkin.Co.Sard.724676_2018.epw,39.22,-106.87,residential,72467693073.csv
+Hayden Yampa Awos,USA_CO_Hayden.Yampa.Awos.725715_2018.epw,40.48,-107.22,residential,72571094025.csv
+Bridgeport Igor I,USA_CT_Bridgeport.Igor.I.725040_2018.epw,41.18,-73.15,residential,72504094702.csv
+Hartford Brainard,USA_CT_Hartford.Brainard.725087_2018.epw,41.74,-72.65,residential,72508714752.csv
+Waterbury Oxford,USA_CT_Waterbury.Oxford.725029_2018.epw,41.48,-73.13,residential,72502754788.csv
+Meriden Markham Muni,USA_CT_Meriden.Markham.Muni.725027_2018.epw,41.51,-72.83,residential,72502754788.csv
+Windham Airport,USA_CT_Windham.Airport.725084_2018.epw,41.74,-72.18,residential,72508454767.csv
+Washington National,USA_DC_Washington.National.724050_2018.epw,38.87,-77.03,residential,72405013743.csv
+Dover Afb,USA_DE_Dover.Afb.724088_2018.epw,39.12,-75.47,residential,72408813707.csv
+Wilmington New Cast,USA_DE_Wilmington.New.Cast.724089_2018.epw,39.67,-75.6,residential,72418013781.csv
+Sussex Co,USA_DE_Sussex.Co.724093_2018.epw,38.69,-75.36,residential,72409313764.csv
+Fort Lauderdale Exec,USA_FL_Fort.Lauderdale.Exec.722039_2018.epw,26.2,-80.17,residential,72203912885.csv
+Miami,USA_FL_Miami.722020_2018.epw,25.82,-80.3,residential,72202012839.csv
+Florida Keys Maratho,USA_FL_Florida.Keys.Maratho.722016_2018.epw,24.73,-81.05,residential,72201612896.csv
+Gainesville Rgnl,USA_FL_Gainesville.Rgnl.722146_2018.epw,29.69,-82.27,residential,74756012816.csv
+Cecil Fld,USA_FL_Cecil.Fld.722067_2018.epw,30.22,-81.87,residential,72206593837.csv
+Panama City Bay Co,USA_FL_Panama.City.Bay.Co.722245_2018.epw,30.21,-85.68,residential,74775013846.csv
+Melbourne Regional,USA_FL_Melbourne.Regional.722040_2018.epw,28.1,-80.65,residential,72204012838.csv
+Marianna Muni,USA_FL_Marianna.Muni.747760_2018.epw,30.84,-85.18,residential,74776003818.csv
+Charlotte Co,USA_FL_Charlotte.Co.722034_2018.epw,26.92,-81.99,residential,72203412812.csv
+Ocala Intl J Taylor,USA_FL_Ocala.Intl.J.Taylor.722055_2018.epw,29.17,-82.22,residential,72205512861.csv
+Naples Muni,USA_FL_Naples.Muni.722038_2018.epw,26.15,-81.78,residential,72203812897.csv
+Cross City Cross Ci,USA_FL_Cross.City.Cross.Ci.722120_2018.epw,29.55,-83.11,residential,72212012833.csv
+Jacksonville Nas,USA_FL_Jacksonville.Nas.722065_2018.epw,30.23,-81.68,residential,72206593837.csv
+Pensacola Rgnl,USA_FL_Pensacola.Rgnl.722223_2018.epw,30.47,-87.19,residential,72222313899.csv
+St Augustine,USA_FL_St.Augustine.994410_2018.epw,29.87,-81.27,residential,72221292814.csv
+Apalachicola Muni,USA_FL_Apalachicola.Muni.722200_2018.epw,29.73,-85.03,residential,72220012832.csv
+Tallahassee Municip,USA_FL_Tallahassee.Municip.722140_2018.epw,30.39,-84.35,residential,72214093805.csv
+Southwest Florida I,USA_FL_Southwest.Florida.I.722108_2018.epw,26.54,-81.76,residential,72210812894.csv
+Valdosta Rgnl,USA_GA_Valdosta.Rgnl.722166_2018.epw,30.78,-83.28,residential,72216693845.csv
+Hernando Co,USA_FL_Hernando.Co.722014_2018.epw,28.47,-82.45,residential,72201412818.csv
+Tampa Intl Airport,USA_FL_Tampa.Intl.Airport.722110_2018.epw,27.96,-82.54,residential,72211012842.csv
+Vero Beach Muni,USA_FL_Vero.Beach.Muni.722045_2018.epw,27.66,-80.42,residential,72210312895.csv
+Perry Foley,USA_FL_Perry.Foley.722224_2018.epw,30.07,-83.57,residential,72212012833.csv
+Leesburg Rgnl,USA_FL_Leesburg.Rgnl.722213_2018.epw,28.82,-81.81,residential,72221312819.csv
+Fort Myers Page Fld,USA_FL_Fort.Myers.Page.Fld.722106_2018.epw,26.59,-81.86,residential,72210612835.csv
+Sarasota Bradenton,USA_FL_Sarasota.Bradenton.722115_2018.epw,27.4,-82.56,residential,72211512871.csv
+St Lucie Co Intl,USA_FL_St.Lucie.Co.Intl.722103_2018.epw,27.5,-80.38,residential,72210312895.csv
+Jacksonville Intnl,USA_FL_Jacksonville.Intnl.722060_2018.epw,30.49,-81.69,residential,72206013889.csv
+Valparaiso Eglin Af,USA_FL_Valparaiso.Eglin.Af.722210_2018.epw,30.48,-86.52,residential,72221013858.csv
+Executive,USA_FL_Executive.722053_2018.epw,28.55,-81.33,residential,72205312841.csv
+Orlando Jetport,USA_FL_Orlando.Jetport.722050_2018.epw,28.43,-81.33,residential,72205012815.csv
+West Palm Beach In,USA_FL_West.Palm.Beach.In.722030_2018.epw,26.69,-80.1,residential,72203012844.csv
+St Petersburg Clear,USA_FL_St.Petersburg.Clear.722116_2018.epw,27.91,-82.69,residential,72211612873.csv
+Whiting Fld Nas Nort,USA_FL_Whiting.Fld.Nas.Nort.722226_2018.epw,30.72,-87.02,residential,72222693841.csv
+Venice Pier,USA_FL_Venice.Pier.994220_2018.epw,27.07,-82.45,residential,72211512871.csv
+Orlando Sanford,USA_FL_Orlando.Sanford.722057_2018.epw,28.78,-81.24,residential,72205712854.csv
+Daytona Beach Intl,USA_FL_Daytona.Beach.Intl.722056_2018.epw,29.18,-81.06,residential,74787012834.csv
+Destin Ft Walton,USA_FL_Destin.Ft.Walton.722069_2018.epw,30.4,-86.47,residential,72206953853.csv
+Alma Bacon Co,USA_GA_Alma.Bacon.Co.722135_2018.epw,31.54,-82.51,residential,72316013870.csv
+Albany Municipal,USA_GA_Albany.Municipal.722160_2018.epw,31.54,-84.19,residential,72216013869.csv
+Moody Afb Valdosta,USA_GA_Moody.Afb.Valdosta.747810_2018.epw,30.97,-83.19,residential,74781013857.csv
+Waycross Ware Co,USA_GA_Waycross.Ware.Co.722130_2018.epw,31.25,-82.4,residential,72213013861.csv
+Savannah Municipal,USA_GA_Savannah.Municipal.722070_2018.epw,32.12,-81.2,residential,72207003822.csv
+Hunter Aaf,USA_GA_Hunter.Aaf.747804_2018.epw,32.01,-81.15,residential,74780413824.csv
+Brunswick Golden Is,USA_GA_Brunswick.Golden.Is.722136_2018.epw,31.26,-81.45,residential,72213653883.csv
+Macon Lewis Bwilso,USA_GA_Macon.Lewis.Bwilso.722170_2018.epw,32.69,-83.65,residential,72217003813.csv
+Winder Barrow,USA_GA_Winder.Barrow.747809_2018.epw,33.98,-83.67,residential,74780903832.csv
+Cartersville,USA_GA_Cartersville.722156_2018.epw,34.12,-84.85,residential,72215653873.csv
+Robins Afb,USA_GA_Robins.Afb.722175_2018.epw,32.63,-83.6,residential,72217513860.csv
+Augusta Bush Field,USA_GA_Augusta.Bush.Field.722180_2018.epw,33.37,-81.97,residential,72218003820.csv
+Atlanta Municipal,USA_GA_Atlanta.Municipal.722190_2018.epw,33.64,-84.43,residential,72219013874.csv
+Newnan Coweta Co,USA_GA_Newnan.Coweta.Co.722176_2018.epw,33.31,-84.77,residential,72217653884.csv
+Marietta Dobbins Af,USA_GA_Marietta.Dobbins.Af.722270_2018.epw,33.92,-84.52,residential,72227013864.csv
+Athens Municipal,USA_GA_Athens.Municipal.723110_2018.epw,33.95,-83.33,residential,72311013873.csv
+Daniel Field,USA_GA_Daniel.Field.722181_2018.epw,33.47,-82.04,residential,72218113837.csv
+Dekalb Peachtree,USA_GA_Dekalb.Peachtree.722196_2018.epw,33.88,-84.3,residential,72219653863.csv
+Fulton Co Arpt Brow,USA_GA_Fulton.Co.Arpt.Brow.722195_2018.epw,33.78,-84.52,residential,72219503888.csv
+Anderson Rgnl,USA_SC_Anderson.Rgnl.723125_2018.epw,34.5,-82.71,residential,72319093846.csv
+Peachtree City Falco,USA_GA_Peachtree.City.Falco.722197_2018.epw,33.36,-84.57,residential,72219753819.csv
+Chattanooga Lovell,USA_TN_Chattanooga.Lovell.723240_2018.epw,35.03,-85.2,residential,72324013882.csv
+Rome Russell Ramos,USA_GA_Rome.Russell.Ramos.723200_2018.epw,34.35,-85.16,residential,72320093801.csv
+Lee Gilmer Mem,USA_GA_Lee.Gilmer.Mem.722185_2018.epw,34.27,-83.83,residential,72218553838.csv
+Dalton,USA_GA_Dalton.722154_2018.epw,34.72,-84.87,residential,72215453885.csv
+Creston Muni,USA_IA_Creston.Muni.725474_2018.epw,41.01,-94.35,residential,72547404915.csv
+Ottumwa Industrial,USA_IA_Ottumwa.Industrial.725465_2018.epw,41.11,-92.45,residential,72546514950.csv
+Audubon Co,USA_IA_Audubon.Co.725498_2018.epw,41.7,-94.92,residential,72549894998.csv
+Cedar Rapids Muni,USA_IA_Cedar.Rapids.Muni.725450_2018.epw,41.88,-91.71,residential,72545014990.csv
+Boone Muni,USA_IA_Boone.Muni.725486_2018.epw,42.05,-93.84,residential,72548604906.csv
+Arthur N Neu,USA_IA_Arthur.N.Neu.725468_2018.epw,42.05,-94.78,residential,72546804910.csv
+Atlantic Muni,USA_IA_Atlantic.Muni.725453_2018.epw,41.41,-95.03,residential,72545314930.csv
+Muscatine Muni,USA_IA_Muscatine.Muni.725487_2018.epw,41.37,-91.14,residential,72548704950.csv
+Lamoni Muni Airport,USA_IA_Lamoni.Muni.Airport.725499_2018.epw,40.63,-93.9,residential,72549994991.csv
+Clinton Muni,USA_IA_Clinton.Muni.725473_2018.epw,41.83,-90.32,residential,72547394979.csv
+Des Moines Intl,USA_IA_Des.Moines.Intl.725460_2018.epw,41.54,-93.67,residential,72546014933.csv
+Southeast Iowa Rgnl,USA_IA_Southeast.Iowa.Rgnl.725455_2018.epw,40.78,-91.13,residential,72542014931.csv
+Dubuque Municipal,USA_IA_Dubuque.Municipal.725470_2018.epw,42.4,-90.7,residential,72547094908.csv
+Shenandoah Muni,USA_IA_Shenandoah.Muni.725467_2018.epw,40.75,-95.4,residential,72546704973.csv
+Omaha,USA_NE_Omaha.725530_2018.epw,41.37,-96.02,residential,72040500436.csv
+Washington Muni,USA_IA_Washington.Muni.725454_2018.epw,41.28,-91.67,residential,72545404903.csv
+Newton Muni,USA_IA_Newton.Muni.725464_2018.epw,41.67,-93.02,residential,72546404977.csv
+Fairfield Muni,USA_IA_Fairfield.Muni.726498_2018.epw,41.05,-91.97,residential,72649804925.csv
+Iowa City Muni,USA_IA_Iowa.City.Muni.725462_2018.epw,41.63,-91.54,residential,72546214937.csv
+Monticello Rgnl,USA_IA_Monticello.Rgnl.725475_2018.epw,42.22,-91.15,residential,72547504953.csv
+Keokuk Muni,USA_IA_Keokuk.Muni.725456_2018.epw,40.46,-91.42,residential,72545604921.csv
+Chariton Muni,USA_IA_Chariton.Muni.725469_2018.epw,41.02,-93.35,residential,72546904913.csv
+Knoxville,USA_IA_Knoxville.725493_2018.epw,41.3,-93.1,residential,72549304962.csv
+Marshall Town Muni,USA_IA_Marshall.Town.Muni.725461_2018.epw,42.11,-92.92,residential,72546194988.csv
+Offutt Afb,USA_NE_Offutt.Afb.725540_2018.epw,41.12,-95.9,residential,72554014949.csv
+Tekamah Muni,USA_NE_Tekamah.Muni.725527_2018.epw,41.76,-96.18,residential,72552794978.csv
+Red Oak Muni,USA_IA_Red.Oak.Muni.725494_2018.epw,41.01,-95.25,residential,72549404966.csv
+Schenck Fld,USA_IA_Schenck.Fld.725479_2018.epw,40.72,-95.02,residential,72547904937.csv
+Council Bluffs Muni,USA_IA_Council.Bluffs.Muni.725497_2018.epw,41.26,-95.75,residential,72549704908.csv
+Davenport Muni,USA_IA_Davenport.Muni.725349_2018.epw,41.61,-90.59,residential,74455094982.csv
+Ames Muni,USA_IA_Ames.Muni.725472_2018.epw,41.99,-93.62,residential,72547294989.csv
+Sioux City Muni,USA_IA_Sioux.City.Muni.725570_2018.epw,42.39,-96.38,residential,72557014943.csv
+Decorah Muni,USA_IA_Decorah.Muni.725476_2018.epw,43.28,-91.73,residential,72547604916.csv
+Waterloo Municipal,USA_IA_Waterloo.Municipal.725480_2018.epw,42.55,-92.4,residential,72548094910.csv
+Storm Lake Muni,USA_IA_Storm.Lake.Muni.725496_2018.epw,42.6,-95.23,residential,72549604976.csv
+Fort Dodge Awos,USA_IA_Fort.Dodge.Awos.725490_2018.epw,42.61,-94.3,residential,72549094933.csv
+Mason City Muni,USA_IA_Mason.City.Muni.725485_2018.epw,43.16,-93.33,residential,72548514940.csv
+Spencer,USA_IA_Spencer.726500_2018.epw,43.16,-95.2,residential,72650014972.csv
+Prairie Du Chien Mun,USA_WI_Prairie.Du.Chien.Mun.726444_2018.epw,43.02,-91.12,residential,72644404963.csv
+Denison Municipal,USA_IA_Denison.Municipal.725477_2018.epw,41.99,-95.37,residential,72547704917.csv
+Estherville Muni,USA_IA_Estherville.Muni.726499_2018.epw,43.41,-94.75,residential,72649994971.csv
+Webster City Muni,USA_IA_Webster.City.Muni.725478_2018.epw,42.44,-93.87,residential,72547804920.csv
+Clarion Muni,USA_IA_Clarion.Muni.725458_2018.epw,42.74,-93.75,residential,72545804907.csv
+Algona,USA_IA_Algona.725457_2018.epw,43.08,-94.27,residential,72545704904.csv
+Sheldon Muni,USA_IA_Sheldon.Muni.725495_2018.epw,43.21,-95.83,residential,72549504975.csv
+Austin Muni,USA_MN_Austin.Muni.727566_2018.epw,43.67,-92.93,residential,72756604902.csv
+Le Mars Muni,USA_IA_Le.Mars.Muni.725484_2018.epw,42.78,-96.18,residential,72548404942.csv
+Orange City Muni,USA_IA_Orange.City.Muni.725489_2018.epw,42.99,-96.05,residential,72548404942.csv
+Boise Municipal,USA_ID_Boise.Municipal.726810_2018.epw,43.57,-116.22,residential,72681024131.csv
+Coeur D Alene Air Te,USA_ID_Coeur.D.Alene.Air.Te.727834_2018.epw,47.77,-116.82,residential,72783424136.csv
+Caldwell Awos,USA_ID_Caldwell.Awos.726813_2018.epw,43.64,-116.63,residential,72681394195.csv
+Burley Muni,USA_ID_Burley.Muni.725867_2018.epw,42.54,-113.77,residential,72586724133.csv
+Lowell,USA_ID_Lowell.725784_2018.epw,46.14,-115.6,residential,72578404109.csv
+Mountain Home Afb,USA_ID_Mountain.Home.Afb.726815_2018.epw,43.04,-115.87,residential,72681524106.csv
+Jerome Co,USA_ID_Jerome.Co.726816_2018.epw,42.73,-114.46,residential,72681604110.csv
+Pullman Moscow Rgnl,USA_WA_Pullman.Moscow.Rgnl.727857_2018.epw,46.74,-117.11,residential,72785794129.csv
+Lewiston Nez Perce,USA_ID_Lewiston.Nez.Perce.727830_2018.epw,46.38,-117.01,residential,72783024149.csv
+Ontaria Muni,USA_OR_Ontaria.Muni.726837_2018.epw,44.02,-117.01,residential,72683724162.csv
+Pocatello Municipal,USA_ID_Pocatello.Municipal.725780_2018.epw,42.92,-112.57,residential,72578024156.csv
+Mullan Awrs,USA_ID_Mullan.Awrs.727836_2018.epw,47.47,-115.8,residential,72681724154.csv
+Joslin Fld Magic Va,USA_ID_Joslin.Fld.Magic.Va.725866_2018.epw,42.48,-114.49,residential,72586694178.csv
+Mc Call Muni,USA_ID_Mc.Call.Muni.725864_2018.epw,44.88,-116.1,residential,72586494182.csv
+Logan Cache,USA_UT_Logan.Cache.724796_2018.epw,41.79,-111.85,residential,72479694128.csv
+Stanley Ranger Stn,USA_ID_Stanley.Ranger.Stn.726824_2018.epw,44.17,-114.93,residential,72682404112.csv
+Idaho Falls Rgnl,USA_ID_Idaho.Falls.Rgnl.725785_2018.epw,43.52,-112.07,residential,72578524145.csv
+Challis,USA_ID_Challis.722142_2018.epw,44.52,-114.22,residential,72214204114.csv
+Rexburg Madison Co,USA_ID_Rexburg.Madison.Co.726818_2018.epw,43.83,-111.88,residential,72681894194.csv
+Lemhi Co,USA_ID_Lemhi.Co.726865_2018.epw,45.12,-113.87,residential,72686524196.csv
+Cape Girardeau Rgnl,USA_MO_Cape.Girardeau.Rgnl.723489_2018.epw,37.23,-89.57,residential,72497593809.csv
+Scott Afb Midameric,USA_IL_Scott.Afb.Midameric.724338_2018.epw,38.53,-89.83,residential,72433813802.csv
+Salem Leckrone,USA_IL_Salem.Leckrone.724330_2018.epw,38.64,-88.95,residential,72433003879.csv
+Lawrenceville Vincen,USA_IL_Lawrenceville.Vincen.725342_2018.epw,38.76,-87.61,residential,72534213809.csv
+Williamson Co Rgnl,USA_IL_Williamson.Co.Rgnl.724339_2018.epw,37.75,-89,residential,72433693810.csv
+Henderson City Co,USA_KY_Henderson.City.Co.724238_2018.epw,37.81,-87.68,residential,72423853886.csv
+Mount Vernon,USA_IL_Mount.Vernon.724335_2018.epw,38.32,-88.86,residential,72433593894.csv
+Paducah Barkley,USA_KY_Paducah.Barkley.724350_2018.epw,37.06,-88.77,residential,72435003816.csv
+Southern Illinois,USA_IL_Southern.Illinois.724336_2018.epw,37.78,-89.25,residential,72433693810.csv
+St Louis Lambert,USA_MO_St.Louis.Lambert.724340_2018.epw,38.75,-90.37,residential,72434013994.csv
+Cahokia St Louis,USA_IL_Cahokia.St.Louis.725314_2018.epw,38.57,-90.16,residential,72531403960.csv
+Quincy Rgnl Baldwin,USA_IL_Quincy.Rgnl.Baldwin.724396_2018.epw,39.94,-91.19,residential,72443093989.csv
+Greater Rockford,USA_IL_Greater.Rockford.725430_2018.epw,42.2,-89.09,residential,72543094822.csv
+Sterling Rockfalls,USA_IL_Sterling.Rockfalls.725326_2018.epw,41.74,-89.67,residential,72532604894.csv
+Jacksonville Muni,USA_IL_Jacksonville.Muni.744666_2018.epw,39.78,-90.23,residential,74466653944.csv
+Univ Of Illinois Wi,USA_IL_Univ.Of.Illinois.Wi.725315_2018.epw,40.04,-88.28,residential,72531594870.csv
+Coles Co Mem,USA_IL_Coles.Co.Mem.725317_2018.epw,39.48,-88.28,residential,72531753802.csv
+Chicago Midway,USA_IL_Chicago.Midway.725340_2018.epw,41.79,-87.75,residential,72534014819.csv
+Decatur,USA_IL_Decatur.725316_2018.epw,39.98,-88.87,residential,72531603887.csv
+Aurora Municipal,USA_IL_Aurora.Municipal.744655_2018.epw,41.77,-88.48,residential,74465504808.csv
+Dupage,USA_IL_Dupage.725305_2018.epw,41.91,-88.25,residential,72530594892.csv
+Terre Haute Intl Hu,USA_IN_Terre.Haute.Intl.Hu.724373_2018.epw,39.45,-87.3,residential,72437303868.csv
+Greater Peoria Muni,USA_IL_Greater.Peoria.Muni.725320_2018.epw,40.67,-89.68,residential,72532014842.csv
+Joliet Rgnl,USA_IL_Joliet.Rgnl.725345_2018.epw,41.52,-88.17,residential,72534514834.csv
+Moline Quad City,USA_IL_Moline.Quad.City.725440_2018.epw,41.47,-90.52,residential,72544014923.csv
+Iowa Co,USA_WI_Iowa.Co.726507_2018.epw,42.89,-90.24,residential,72650754907.csv
+Chicago Waukegan,USA_IL_Chicago.Waukegan.725347_2018.epw,42.42,-87.87,residential,72534714880.csv
+Marseilles Island,USA_IL_Marseilles.Island.744600_2018.epw,41.37,-88.68,residential,72013704867.csv
+Springfield Capital,USA_IL_Springfield.Capital.724390_2018.epw,39.85,-89.68,residential,72439093822.csv
+Central Illinois Rg,USA_IL_Central.Illinois.Rg.724397_2018.epw,40.48,-88.92,residential,72439754831.csv
+Lewis University,USA_IL_Lewis.University.725348_2018.epw,41.61,-88.08,residential,72534804831.csv
+Indianapolis I Mun,USA_IN_Indianapolis.I.Mun.724380_2018.epw,39.71,-86.27,residential,72438093819.csv
+Bowman Fld,USA_KY_Bowman.Fld.724235_2018.epw,38.23,-85.66,residential,72423513810.csv
+Huntingburg,USA_IN_Huntingburg.724365_2018.epw,38.25,-86.95,residential,72436553896.csv
+Cincinnati Greater,USA_KY_Cincinnati.Greater.724210_2018.epw,39.04,-84.67,residential,72421093814.csv
+Louisville Standifo,USA_KY_Louisville.Standifo.724230_2018.epw,38.18,-85.73,residential,72423093821.csv
+Evansville Regional,USA_IN_Evansville.Regional.724320_2018.epw,38.04,-87.54,residential,72432093817.csv
+Monroe Co,USA_IN_Monroe.Co.724375_2018.epw,39.14,-86.62,residential,72437503893.csv
+Fort Knox Godman,USA_KY_Fort.Knox.Godman.724240_2018.epw,37.9,-85.97,residential,72424013807.csv
+Fort Wayne Baer Fld,USA_IN_Fort.Wayne.Baer.Fld.725330_2018.epw,41.01,-85.21,residential,72533014827.csv
+Shelbyville Muni,USA_IN_Shelbyville.Muni.724356_2018.epw,39.58,-85.8,residential,72435653866.csv
+Purdue Univ,USA_IN_Purdue.Univ.724386_2018.epw,40.41,-86.94,residential,72438614835.csv
+Delaware Co Johnson,USA_IN_Delaware.Co.Johnson.725336_2018.epw,40.23,-85.39,residential,72533694895.csv
+Eagle Creek Airpark,USA_IN_Eagle.Creek.Airpark.724384_2018.epw,39.83,-86.3,residential,72438453842.csv
+Grissom Arb,USA_IN_Grissom.Arb.725335_2018.epw,40.65,-86.15,residential,72533594833.csv
+South Bend Stjosep,USA_IN_South.Bend.Stjosep.725350_2018.epw,41.71,-86.33,residential,72535014848.csv
+Butler Co Rgnl,USA_OH_Butler.Co.Rgnl.725217_2018.epw,39.36,-84.53,residential,72521753855.csv
+Porter Co Muni,USA_IN_Porter.Co.Muni.725327_2018.epw,41.45,-87.01,residential,72532704846.csv
+Kirsch Muni,USA_MI_Kirsch.Muni.725383_2018.epw,41.82,-85.44,residential,72538354827.csv
+Branch Co Mem,USA_MI_Branch.Co.Mem.725414_2018.epw,41.93,-85.05,residential,72541404886.csv
+Chanute Martin Johns,USA_KS_Chanute.Martin.Johns.724507_2018.epw,37.67,-95.48,residential,72450713981.csv
+Kansas City Intl,USA_MO_Kansas.City.Intl.724460_2018.epw,39.3,-94.72,residential,72446003947.csv
+Medicine Lodge Amos,USA_KS_Medicine.Lodge.Amos.724520_2018.epw,37.28,-98.55,residential,72452003957.csv
+Great Bend Muni,USA_KS_Great.Bend.Muni.724517_2018.epw,38.34,-98.85,residential,72451713940.csv
+Joplin Rgnl,USA_MO_Joplin.Rgnl.723495_2018.epw,37.15,-94.5,residential,72349513987.csv
+Falls City Brenner,USA_NE_Falls.City.Brenner.725533_2018.epw,40.08,-95.59,residential,72553394957.csv
+Col James Jabara,USA_KS_Col.James.Jabara.724504_2018.epw,37.75,-97.22,residential,72450403974.csv
+Emporia Muni,USA_KS_Emporia.Muni.724556_2018.epw,38.33,-96.19,residential,72455613989.csv
+Coffeyville Muni,USA_KS_Coffeyville.Muni.724519_2018.epw,37.09,-95.57,residential,72451993967.csv
+Dodge City Awos,USA_KS_Dodge.City.Awos.724510_2018.epw,37.77,-99.97,residential,72451013985.csv
+Ft Riley Marshall,USA_KS_Ft.Riley.Marshall.724550_2018.epw,39.06,-96.76,residential,72455013947.csv
+Strother Fld,USA_KS_Strother.Fld.724502_2018.epw,37.17,-97.04,residential,72450213932.csv
+St Joseph Rose Cra,USA_MO_St.Joseph.Rose.Cra.724490_2018.epw,39.77,-94.91,residential,72449013993.csv
+Lawrence Muni,USA_KS_Lawrence.Muni.724508_2018.epw,39.01,-95.21,residential,72450803997.csv
+Tri City,USA_KS_Tri.City.745431_2018.epw,37.33,-95.5,residential,74543103998.csv
+Russell Muni,USA_KS_Russell.Muni.724585_2018.epw,38.87,-98.83,residential,72458593997.csv
+Garden City Rgnl,USA_KS_Garden.City.Rgnl.724515_2018.epw,37.93,-100.73,residential,72451523064.csv
+Liberal Muni,USA_KS_Liberal.Muni.724516_2018.epw,37.04,-100.96,residential,72451623020.csv
+Newton City Co,USA_KS_Newton.City.Co.724509_2018.epw,38.07,-97.27,residential,72450953939.csv
+Topeka Billard Muni,USA_KS_Topeka.Billard.Muni.724560_2018.epw,39.07,-95.63,residential,72456013996.csv
+Johnson Co Executive,USA_KS_Johnson.Co.Executive.724468_2018.epw,38.85,-94.74,residential,72446803967.csv
+Hutchinson Muni,USA_KS_Hutchinson.Muni.724506_2018.epw,38.07,-97.86,residential,72450613986.csv
+Salina Muni,USA_KS_Salina.Muni.724586_2018.epw,38.81,-97.66,residential,72458603919.csv
+Johnson Co Industr,USA_KS_Johnson.Co.Industr.724475_2018.epw,38.83,-94.89,residential,72447593909.csv
+Beatrice Muni,USA_NE_Beatrice.Muni.725515_2018.epw,40.3,-96.75,residential,72551594947.csv
+Elkhart Morton Co,USA_KS_Elkhart.Morton.Co.724604_2018.epw,37,-101.87,residential,72460493076.csv
+Forbes Fld,USA_KS_Forbes.Fld.724565_2018.epw,38.95,-95.66,residential,72456513920.csv
+Manhattan Rgnl,USA_KS_Manhattan.Rgnl.724555_2018.epw,39.13,-96.68,residential,72455503936.csv
+Hays Rgnl,USA_KS_Hays.Rgnl.724518_2018.epw,38.85,-99.28,residential,72451803968.csv
+Wichita Mid Contine,USA_KS_Wichita.Mid.Contine.724500_2018.epw,37.65,-97.43,residential,72450003928.csv
+Mc Connell Afb,USA_KS_Mc.Connell.Afb.724505_2018.epw,37.62,-97.27,residential,72450503923.csv
+Charles B Wheeler D,USA_MO_Charles.B.Wheeler.D.724463_2018.epw,39.12,-94.59,residential,72446313988.csv
+Goodland Renner Fie,USA_KS_Goodland.Renner.Fie.724650_2018.epw,39.37,-101.69,residential,72465023065.csv
+Concordia Blosser M,USA_KS_Concordia.Blosser.M.724580_2018.epw,39.55,-97.65,residential,72458013984.csv
+Mccook Rgnl,USA_NE_Mccook.Rgnl.725625_2018.epw,40.21,-100.59,residential,72562594040.csv
+Hill City Muni,USA_KS_Hill.City.Muni.724655_2018.epw,39.38,-99.83,residential,72465593990.csv
+Brewster Fld,USA_NE_Brewster.Fld.725628_2018.epw,40.45,-99.33,residential,72562804935.csv
+Somerset Pulaski Co,USA_KY_Somerset.Pulaski.Co.724354_2018.epw,37.05,-84.6,residential,72435463815.csv
+Bowling Green Warre,USA_KY_Bowling.Green.Warre.746716_2018.epw,36.98,-86.44,residential,74671693808.csv
+Capital City Arpt,USA_KY_Capital.City.Arpt.724233_2018.epw,38.19,-84.9,residential,72423353841.csv
+Jackson Carroll Arpt,USA_KY_Jackson.Carroll.Arpt.724236_2018.epw,37.59,-83.31,residential,72419003889.csv
+London Corbin Arpt,USA_KY_London.Corbin.Arpt.724243_2018.epw,37.09,-84.08,residential,72424303849.csv
+Lexington Blue Gras,USA_KY_Lexington.Blue.Gras.724220_2018.epw,38.04,-84.61,residential,72422093820.csv
+Huntington Tri Stat,USA_WV_Huntington.Tri.Stat.724250_2018.epw,38.38,-82.56,residential,72425003860.csv
+Cincinnati Muni Lun,USA_OH_Cincinnati.Muni.Lun.724297_2018.epw,39.1,-84.42,residential,72429793812.csv
+Fort Campbell Aaf,USA_KY_Fort.Campbell.Aaf.746710_2018.epw,36.67,-87.5,residential,74671013806.csv
+Lonesome Pine,USA_VA_Lonesome.Pine.724117_2018.epw,36.99,-82.52,residential,72411763802.csv
+Lafayette Rgnl,USA_LA_Lafayette.Rgnl.722405_2018.epw,30.21,-91.99,residential,72240513976.csv
+Alexandria Int,USA_LA_Alexandria.Int.747540_2018.epw,31.34,-92.56,residential,74754093915.csv
+Baton Rouge Metro R,USA_LA_Baton.Rouge.Metro.R.722317_2018.epw,30.54,-91.15,residential,72231203908.csv
+Harry P Williams Mem,USA_LA_Harry.P.Williams.Mem.722329_2018.epw,29.71,-91.33,residential,72232912936.csv
+Esler Rgnl,USA_LA_Esler.Rgnl.722487_2018.epw,31.4,-92.3,residential,72248713935.csv
+Lake Charles Muni,USA_LA_Lake.Charles.Muni.722400_2018.epw,30.13,-93.23,residential,72240003937.csv
+New Iberia Acadiana,USA_LA_New.Iberia.Acadiana.722314_2018.epw,30.04,-91.88,residential,72231453915.csv
+New Orleans Moisant,USA_LA_New.Orleans.Moisant.722310_2018.epw,29.99,-90.25,residential,72231012916.csv
+Lakefront,USA_LA_Lakefront.722315_2018.epw,30.04,-90.03,residential,72231553917.csv
+New Orleans Nas Jrb,USA_LA_New.Orleans.Nas.Jrb.722316_2018.epw,29.83,-90.03,residential,72231612958.csv
+Slidell,USA_LA_Slidell.722366_2018.epw,30.35,-89.82,residential,72233053865.csv
+Barksdale Afb,USA_LA_Barksdale.Afb.722485_2018.epw,32.5,-93.66,residential,72248513944.csv
+Shreveport Regional,USA_LA_Shreveport.Regional.722480_2018.epw,32.45,-93.82,residential,72248013957.csv
+Monroe Rgnl,USA_LA_Monroe.Rgnl.722486_2018.epw,32.51,-92.04,residential,72248613942.csv
+Natchez Hardy Awos,USA_MS_Natchez.Hardy.Awos.722357_2018.epw,31.61,-91.3,residential,72235703961.csv
+Vicksburg Tallulah,USA_LA_Vicksburg.Tallulah.722488_2018.epw,32.35,-91.03,residential,72248803996.csv
+Fort Polk Army,USA_LA_Fort.Polk.Army.722390_2018.epw,31.05,-93.19,residential,72239003931.csv
+Barnstable Muni Boa,USA_MA_Barnstable.Muni.Boa.725067_2018.epw,41.67,-70.28,residential,72506794720.csv
+Harriman And West,USA_MA_Harriman.And.West.725075_2018.epw,42.7,-73.17,residential,72507554768.csv
+Taunton Muni,USA_MA_Taunton.Muni.725068_2018.epw,41.88,-71.02,residential,72506854777.csv
+Marthas Vineyard,USA_MA_Marthas.Vineyard.725066_2018.epw,41.39,-70.62,residential,72506694724.csv
+Beverly Muni,USA_MA_Beverly.Muni.725088_2018.epw,42.58,-70.92,residential,72508854733.csv
+Dillant Hopkins,USA_NH_Dillant.Hopkins.726165_2018.epw,42.79,-72.28,residential,72616594721.csv
+Chicopee Falls West,USA_MA_Chicopee.Falls.West.744910_2018.epw,42.2,-72.53,residential,74491014703.csv
+Laurence G Hanscom,USA_MA_Laurence.G.Hanscom.725059_2018.epw,42.47,-71.29,residential,72505914702.csv
+Nantucket Mem,USA_MA_Nantucket.Mem.725063_2018.epw,41.25,-70.06,residential,72506994624.csv
+Norwood Mem,USA_MA_Norwood.Mem.725098_2018.epw,42.19,-71.17,residential,72509854704.csv
+Plymouth Municipal,USA_MA_Plymouth.Municipal.725064_2018.epw,41.91,-70.73,residential,72506454769.csv
+Boston Logan Intl,USA_MA_Boston.Logan.Intl.725090_2018.epw,42.36,-71.01,residential,72509014739.csv
+Worcester Regional Arpt,USA_MA_Worcester.Regional.Arpt.725095_2018.epw,42.27,-71.88,residential,72510094746.csv
+Winchester Rgnl,USA_VA_Winchester.Rgnl.724053_2018.epw,39.14,-78.13,residential,72405303717.csv
+Baltimore Washingto,USA_MD_Baltimore.Washingto.724060_2018.epw,39.17,-76.68,residential,72406093721.csv
+Patuxent River Nas,USA_MD_Patuxent.River.Nas.724040_2018.epw,38.28,-76.4,residential,72404013721.csv
+York,USA_PA_York.725114_2018.epw,39.92,-76.87,residential,72511493778.csv
+Quantico Mcaf,USA_VA_Quantico.Mcaf.724035_2018.epw,38.5,-77.3,residential,72403513773.csv
+Leesburg Executive,USA_VA_Leesburg.Executive.724055_2018.epw,39.08,-77.55,residential,72405503714.csv
+Thomas Point,USA_MD_Thomas.Point.994400_2018.epw,38.9,-76.43,residential,72215899999.csv
+Andrews Afb Camp Sp,USA_MD_Andrews.Afb.Camp.Sp.745940_2018.epw,38.82,-76.85,residential,74594013705.csv
+Wallops Isl Stn,USA_VA_Wallops.Isl.Stn.724020_2018.epw,37.94,-75.5,residential,72402093739.csv
+Hagerstown Rgnl Ric,USA_MD_Hagerstown.Rgnl.Ric.724066_2018.epw,39.71,-77.73,residential,72406693706.csv
+Salisbury Ocean Cit,USA_MD_Salisbury.Ocean.Cit.724045_2018.epw,38.34,-75.51,residential,72398093720.csv
+Ocean City Muni,USA_MD_Ocean.City.Muni.745946_2018.epw,38.31,-75.12,residential,74594693786.csv
+Morgantown Muni Wal,USA_WV_Morgantown.Muni.Wal.724176_2018.epw,39.64,-79.92,residential,72417613736.csv
+Auburn Lewiston Muni,USA_ME_Auburn.Lewiston.Muni.726184_2018.epw,44.05,-70.28,residential,72618494709.csv
+Portland Intnl Jet,USA_ME_Portland.Intnl.Jet.726060_2018.epw,43.64,-70.3,residential,72606014764.csv
+Augusta State Arpt,USA_ME_Augusta.State.Arpt.726185_2018.epw,44.32,-69.8,residential,72618514605.csv
+Hancock Co Bar Harbo,USA_ME_Hancock.Co.Bar.Harbo.726077_2018.epw,44.44,-68.37,residential,72607714616.csv
+Matinicus Rock,USA_ME_Matinicus.Rock.994370_2018.epw,43.78,-68.87,residential,72607994601.csv
+Wiscasset,USA_ME_Wiscasset.727135_2018.epw,43.96,-69.71,residential,72713594623.csv
+Eastern Slopes Rgnl,USA_ME_Eastern.Slopes.Rgnl.726183_2018.epw,43.99,-70.95,residential,72618354772.csv
+Bangor Intl,USA_ME_Bangor.Intl.726088_2018.epw,44.81,-68.82,residential,72607714616.csv
+Greenville,USA_ME_Greenville.726190_2018.epw,45.47,-69.58,residential,72619094626.csv
+Waterville R Lafleur,USA_ME_Waterville.R.Lafleur.726073_2018.epw,44.53,-69.67,residential,72607314615.csv
+Sanford Rgnl,USA_ME_Sanford.Rgnl.726064_2018.epw,43.39,-70.7,residential,72606464709.csv
+Presque Isle Awos,USA_ME_Presque.Isle.Awos.727130_2018.epw,46.69,-68.03,residential,72713014604.csv
+Tulip City,USA_MI_Tulip.City.725394_2018.epw,42.75,-86.1,residential,72539404839.csv
+W K Kellogg,USA_MI_W.K.Kellogg.725396_2018.epw,42.31,-85.25,residential,72539614815.csv
+Mbs Intl,USA_MI_Mbs.Intl.726379_2018.epw,43.53,-84.08,residential,72637914845.csv
+Southwest Michigan,USA_MI_Southwest.Michigan.726355_2018.epw,42.13,-86.42,residential,72635594871.csv
+Lansing Capital Cit,USA_MI_Lansing.Capital.Cit.725390_2018.epw,42.78,-84.58,residential,72539014836.csv
+Flint Bishop Intl,USA_MI_Flint.Bishop.Intl.726370_2018.epw,42.97,-83.75,residential,72637014826.csv
+Gratiot Community,USA_MI_Gratiot.Community.725405_2018.epw,43.32,-84.69,residential,72540554816.csv
+Hillsdale Municipal,USA_MI_Hillsdale.Municipal.725409_2018.epw,41.92,-84.58,residential,72540904882.csv
+Mason Jewett Fld,USA_MI_Mason.Jewett.Fld.725417_2018.epw,42.57,-84.42,residential,72541754822.csv
+Grand Rapids Kent C,USA_MI_Grand.Rapids.Kent.C.726350_2018.epw,42.88,-85.52,residential,72635094860.csv
+Jackson Co Reynolds,USA_MI_Jackson.Co.Reynolds.725395_2018.epw,42.26,-84.46,residential,72539514833.csv
+Kalamazoo Battle Cr,USA_MI_Kalamazoo.Battle.Cr.726357_2018.epw,42.24,-85.55,residential,72635794815.csv
+Oakland Co Intl,USA_MI_Oakland.Co.Intl.726375_2018.epw,42.67,-83.42,residential,72637594817.csv
+Lenawee Co,USA_MI_Lenawee.Co.725404_2018.epw,41.87,-84.08,residential,72540404847.csv
+Livingston Co,USA_MI_Livingston.Co.725378_2018.epw,42.63,-83.98,residential,72537804887.csv
+Selfridge Angb,USA_MI_Selfridge.Angb.725377_2018.epw,42.6,-82.83,residential,72537514822.csv
+Custer,USA_MI_Custer.725418_2018.epw,41.93,-83.43,residential,72541854823.csv
+Muskegon,USA_MI_Muskegon.726360_2018.epw,43.17,-86.24,residential,99734199999.csv
+St Clair Co Intl,USA_MI_St.Clair.Co.Intl.725384_2018.epw,42.91,-82.52,residential,72538404888.csv
+Ann Arbor Municipal,USA_MI_Ann.Arbor.Municipal.725374_2018.epw,42.22,-83.75,residential,72537494889.csv
+Detroit Metropolita,USA_MI_Detroit.Metropolita.725370_2018.epw,42.22,-83.35,residential,72537094847.csv
+Oscoda Wurtsmith,USA_MI_Oscoda.Wurtsmith.726395_2018.epw,44.45,-83.37,residential,72639514808.csv
+Manistique Amos,USA_MI_Manistique.Amos.726399_2018.epw,45.95,-86.23,residential,72540804881.csv
+Alpena Phelps Colli,USA_MI_Alpena.Phelps.Colli.726390_2018.epw,45.07,-83.58,residential,72639094849.csv
+Antrim Co,USA_MI_Antrim.Co.727436_2018.epw,44.99,-85.19,residential,72743604863.csv
+Manistee Co Blacker,USA_MI_Manistee.Co.Blacker.726385_2018.epw,44.27,-86.23,residential,72638594894.csv
+Charlevoix Muni,USA_MI_Charlevoix.Muni.727434_2018.epw,45.31,-85.27,residential,72743404870.csv
+Pellston Rgnl Arpt,USA_MI_Pellston.Rgnl.Arpt.727347_2018.epw,45.57,-84.8,residential,72734714841.csv
+Mount Pleasant Muni,USA_MI_Mount.Pleasant.Muni.725424_2018.epw,43.62,-84.73,residential,72542404885.csv
+Houghton Lake Rosco,USA_MI_Houghton.Lake.Rosco.726380_2018.epw,44.37,-84.69,residential,72638094814.csv
+Delta Co,USA_MI_Delta.Co.726480_2018.epw,45.72,-87.09,residential,72648094853.csv
+Ford,USA_MI_Ford.727437_2018.epw,45.82,-88.11,residential,72743794893.csv
+Cherry Capital,USA_MI_Cherry.Capital.726387_2018.epw,44.74,-85.58,residential,72638714850.csv
+Huron Co Mem,USA_MI_Huron.Co.Mem.725406_2018.epw,43.78,-82.98,residential,72540654817.csv
+Roben Hood,USA_MI_Roben.Hood.725416_2018.epw,43.72,-85.5,residential,72541614864.csv
+Sawyer Intl,USA_MI_Sawyer.Intl.726284_2018.epw,46.35,-87.38,residential,72019854813.csv
+Mason Co,USA_MI_Mason.Co.726364_2018.epw,43.96,-86.4,residential,72636404883.csv
+Menominee Marinette,USA_MI_Menominee.Marinette.726487_2018.epw,45.13,-87.64,residential,72648794896.csv
+Wexford Co,USA_MI_Wexford.Co.726384_2018.epw,44.28,-85.42,residential,72638414817.csv
+Gaylord Rgnl,USA_MI_Gaylord.Rgnl.725407_2018.epw,45.01,-84.7,residential,72540704854.csv
+Houghton County,USA_MI_Houghton.County.727440_2018.epw,47.17,-88.51,residential,72744014858.csv
+Sault Ste Marie,USA_MI_Sault.Ste.Marie.727340_2018.epw,46.47,-84.37,residential,72734014847.csv
+Gocebic Iron Co,USA_MI_Gocebic.Iron.Co.727445_2018.epw,46.53,-90.12,residential,72744594926.csv
+Copper Harbor,USA_MI_Copper.Harbor.725387_2018.epw,47.47,-87.88,residential,72538794899.csv
+Luce Co,USA_MI_Luce.Co.726394_2018.epw,46.31,-85.45,residential,72639404874.csv
+Mackinack Island,USA_MI_Mackinack.Island.727435_2018.epw,45.87,-84.64,residential,72743554820.csv
+Eagle River Union,USA_WI_Eagle.River.Union.726504_2018.epw,45.93,-89.27,residential,72650454838.csv
+Anoka Co Blaine,USA_MN_Anoka.Co.Blaine.726577_2018.epw,45.15,-93.2,residential,72657594960.csv
+St Cloud Municipal,USA_MN_St.Cloud.Municipal.726550_2018.epw,45.55,-94.05,residential,72655014926.csv
+Ortonville Muni Mart,USA_MN_Ortonville.Muni.Mart.727515_2018.epw,45.31,-96.42,residential,72751504982.csv
+Mankata Rgnl Arpt,USA_MN_Mankata.Rgnl.Arpt.726585_2018.epw,44.22,-93.92,residential,72658514954.csv
+Redwood Falls Muni,USA_MN_Redwood.Falls.Muni.726556_2018.epw,44.55,-95.08,residential,72655614992.csv
+Flying Cloud,USA_MN_Flying.Cloud.726579_2018.epw,44.83,-93.47,residential,72657994963.csv
+Montevideo Chippewa,USA_MN_Montevideo.Chippewa.726553_2018.epw,44.97,-95.7,residential,72655304951.csv
+Rush City Rgnl,USA_MN_Rush.City.Rgnl.726679_2018.epw,45.7,-92.95,residential,72667904969.csv
+Windom Muni,USA_MN_Windom.Muni.727506_2018.epw,43.91,-95.1,residential,72750604952.csv
+South St Paul Muni,USA_MN_South.St.Paul.Muni.726603_2018.epw,44.85,-93.03,residential,72660304974.csv
+Rochester Municipal,USA_MN_Rochester.Municipal.726440_2018.epw,43.9,-92.49,residential,72644014925.csv
+Chandler Fld,USA_MN_Chandler.Fld.726557_2018.epw,45.88,-95.39,residential,72655714910.csv
+Fairmont Muni Awos,USA_MN_Fairmont.Muni.Awos.726586_2018.epw,43.65,-94.42,residential,72658694948.csv
+Albert Lea Awos,USA_MN_Albert.Lea.Awos.726589_2018.epw,43.68,-93.37,residential,72658994968.csv
+Red Wing Rgnl,USA_MN_Red.Wing.Rgnl.726564_2018.epw,44.59,-92.48,residential,72656404967.csv
+Crystal,USA_MN_Crystal.726575_2018.epw,45.06,-93.35,residential,72657594960.csv
+La Crosse Municipal,USA_WI_La.Crosse.Municipal.726430_2018.epw,43.88,-91.25,residential,72643014920.csv
+Cambridge Muni,USA_MN_Cambridge.Muni.727503_2018.epw,45.56,-93.25,residential,72750304909.csv
+Jackson Muni,USA_MN_Jackson.Muni.726593_2018.epw,43.65,-94.98,residential,72659304946.csv
+Willmar Rco,USA_MN_Willmar.Rco.726576_2018.epw,45.12,-95.08,residential,72038600125.csv
+Lac Qui Parle Co,USA_MN_Lac.Qui.Parle.Co.727466_2018.epw,44.99,-96.17,residential,72746604918.csv
+Pipestone Muni,USA_MN_Pipestone.Muni.726566_2018.epw,43.98,-96.3,residential,72656604965.csv
+Sw Minnesota Rgnl,USA_MN_Sw.Minnesota.Rgnl.726559_2018.epw,44.45,-95.82,residential,72655994976.csv
+Hutchinson Muni Butl,USA_MN_Hutchinson.Muni.Butl.726569_2018.epw,44.86,-94.37,residential,72656904933.csv
+Litchfield Muni,USA_MN_Litchfield.Muni.726583_2018.epw,45.15,-94.5,residential,72658304941.csv
+Worthington Muni,USA_MN_Worthington.Muni.726587_2018.epw,43.66,-95.57,residential,72658794927.csv
+Glenwood Muni,USA_MN_Glenwood.Muni.726547_2018.epw,45.64,-95.32,residential,72654704931.csv
+St Paul Downtown Ho,USA_MN_St.Paul.Downtown.Ho.726584_2018.epw,44.93,-93.05,residential,72658414927.csv
+Morris Muni,USA_MN_Morris.Muni.726565_2018.epw,45.57,-95.97,residential,72656504948.csv
+Wheaton Muni,USA_MN_Wheaton.Muni.727533_2018.epw,45.78,-96.53,residential,72753304922.csv
+Winona Muni Conrad F,USA_MN_Winona.Muni.Conrad.F.726588_2018.epw,44.08,-91.7,residential,72658804956.csv
+Aitkin Muni Kurtz Fl,USA_MN_Aitkin.Muni.Kurtz.Fl.727504_2018.epw,46.55,-93.67,residential,72750494999.csv
+Detroit Lakes Wethin,USA_MN_Detroit.Lakes.Wethin.727457_2018.epw,46.83,-95.88,residential,72745794962.csv
+Bemidji Municipal,USA_MN_Bemidji.Municipal.727550_2018.epw,47.51,-94.93,residential,72755014958.csv
+Cloquet Carlton Co,USA_MN_Cloquet.Carlton.Co.726558_2018.epw,46.7,-92.5,residential,72655804914.csv
+Pine River Rgnl,USA_MN_Pine.River.Rgnl.727508_2018.epw,46.73,-94.38,residential,72750854915.csv
+Fargo Hector Field,USA_ND_Fargo.Hector.Field.727530_2018.epw,46.93,-96.81,residential,72753014914.csv
+Grand Marias,USA_MN_Grand.Marias.727469_2018.epw,47.75,-90.34,residential,72746994992.csv
+Brainerd Lakes Rgnl,USA_MN_Brainerd.Lakes.Rgnl.726555_2018.epw,46.41,-94.13,residential,72655594938.csv
+Park Rapids Muni Kon,USA_MN_Park.Rapids.Muni.Kon.727453_2018.epw,46.9,-95.07,residential,72745394967.csv
+Grand Rapids Itasca,USA_MN_Grand.Rapids.Itasca.727458_2018.epw,47.16,-93.48,residential,72745894919.csv
+Mora Muni,USA_MN_Mora.Muni.727475_2018.epw,45.89,-93.27,residential,72747504940.csv
+Hallock Muni,USA_MN_Hallock.Muni.727478_2018.epw,48.75,-96.93,residential,72747804934.csv
+International Falls,USA_MN_International.Falls.727470_2018.epw,48.57,-93.4,residential,72747014918.csv
+Silver Bay Muni,USA_MN_Silver.Bay.Muni.727556_2018.epw,47.25,-91.4,residential,72755604905.csv
+Baudette Intl,USA_MN_Baudette.Intl.727476_2018.epw,48.73,-94.61,residential,72747694961.csv
+Thief River Falls Rg,USA_MN_Thief.River.Falls.Rg.727555_2018.epw,48.07,-96.18,residential,72755594956.csv
+Princeton Muni,USA_MN_Princeton.Muni.726682_2018.epw,45.56,-93.61,residential,72668254914.csv
+Wadena,USA_MN_Wadena.726561_2018.epw,46.45,-95.2,residential,72656194997.csv
+Crookston Muni Kirkw,USA_MN_Crookston.Muni.Kirkw.727452_2018.epw,47.84,-96.62,residential,72745204912.csv
+Roseau Muni Billberg,USA_MN_Roseau.Muni.Billberg.727477_2018.epw,48.86,-95.68,residential,72747704970.csv
+Duluth Intl Airport,USA_MN_Duluth.Intl.Airport.727450_2018.epw,46.84,-92.19,residential,72745014913.csv
+Staples Muni,USA_MN_Staples.Muni.727514_2018.epw,46.38,-94.81,residential,72751454910.csv
+Columbia Regional,USA_MO_Columbia.Regional.724450_2018.epw,38.82,-92.22,residential,72445003945.csv
+Rogers Muni Carter F,USA_AR_Rogers.Muni.Carter.F.723449_2018.epw,36.37,-94.1,residential,72344953954.csv
+Sedalia Memorial,USA_MO_Sedalia.Memorial.724453_2018.epw,38.7,-93.18,residential,72445303994.csv
+Poplar Bluff Amos,USA_MO_Poplar.Bluff.Amos.723300_2018.epw,36.77,-90.33,residential,72330003975.csv
+Jefferson City Mem,USA_MO_Jefferson.City.Mem.724458_2018.epw,38.59,-92.16,residential,72445803963.csv
+Lee C Fine Mem,USA_MO_Lee.C.Fine.Mem.724459_2018.epw,38.1,-92.55,residential,72445953931.csv
+Whiteman Afb,USA_MO_Whiteman.Afb.724467_2018.epw,38.73,-93.55,residential,72446713930.csv
+Springfield Muni,USA_MO_Springfield.Muni.724400_2018.epw,37.24,-93.39,residential,72440013995.csv
+Rolla Vichy Airport,USA_MO_Rolla.Vichy.Airport.724456_2018.epw,38.13,-91.77,residential,72442013997.csv
+Spirit Of St Louis,USA_MO_Spirit.Of.St.Louis.724345_2018.epw,38.66,-90.66,residential,72434503966.csv
+Farmington Rgnl,USA_MO_Farmington.Rgnl.724454_2018.epw,37.76,-90.42,residential,72445493996.csv
+Kirksville Rgnl,USA_MO_Kirksville.Rgnl.724455_2018.epw,40.1,-92.54,residential,72445514938.csv
+Gulfport Biloxi Int,USA_MS_Gulfport.Biloxi.Int.747685_2018.epw,30.41,-89.07,residential,74757093874.csv
+Trent Lott Intl,USA_MS_Trent.Lott.Intl.747688_2018.epw,30.46,-88.53,residential,74768853858.csv
+Hattiesburg Laurel,USA_MS_Hattiesburg.Laurel.722348_2018.epw,31.47,-89.34,residential,72234853808.csv
+Tupelo Cd Lemons,USA_MS_Tupelo.Cd.Lemons.723320_2018.epw,34.26,-88.77,residential,72332093862.csv
+Mc Comb Pike Co Joh,USA_MS_Mc.Comb.Pike.Co.Joh.722358_2018.epw,31.18,-90.47,residential,72235893919.csv
+Greenwood Leflore,USA_MS_Greenwood.Leflore.722359_2018.epw,33.5,-90.08,residential,74758013978.csv
+Jackson Allen C Th,USA_MS_Jackson.Allen.C.Th.722350_2018.epw,32.32,-90.08,residential,72235003940.csv
+Dillon Airport,USA_MT_Dillon.Airport.726796_2018.epw,45.26,-112.55,residential,72770024138.csv
+Sheridan Co Arpt,USA_WY_Sheridan.Co.Arpt.726660_2018.epw,44.77,-106.98,residential,72666024029.csv
+Havre Amos,USA_MT_Havre.Amos.727770_2018.epw,48.56,-109.78,residential,72777094012.csv
+Helena Regional,USA_MT_Helena.Regional.727720_2018.epw,46.61,-111.96,residential,72772024144.csv
+Cody Muni Awos,USA_WY_Cody.Muni.Awos.726700_2018.epw,44.62,-108.95,residential,72670024045.csv
+Baker Muni,USA_MT_Baker.Muni.726777_2018.epw,46.36,-104.25,residential,72677794055.csv
+Great Falls Intl,USA_MT_Great.Falls.Intl.727750_2018.epw,47.47,-111.38,residential,72775024143.csv
+Miles City,USA_MT_Miles.City.742300_2018.epw,46.43,-105.89,residential,74230024037.csv
+L M Clayton,USA_MT_L.M.Clayton.727686_2018.epw,48.09,-105.57,residential,72768694017.csv
+Dawson Community,USA_MT_Dawson.Community.726676_2018.epw,47.13,-104.8,residential,72667624087.csv
+Bert Mooney,USA_MT_Bert.Mooney.726785_2018.epw,45.95,-112.51,residential,72774024135.csv
+Lewistown Muni,USA_MT_Lewistown.Muni.726776_2018.epw,47.05,-109.47,residential,72677624036.csv
+Kalispell Glacier P,USA_MT_Kalispell.Glacier.P.727790_2018.epw,48.3,-114.26,residential,72779024146.csv
+Gallatin Fld,USA_MT_Gallatin.Fld.726797_2018.epw,45.79,-111.15,residential,72679724132.csv
+Jordan,USA_MT_Jordan.727684_2018.epw,47.33,-106.95,residential,72768494051.csv
+Cut Bank Muni,USA_MT_Cut.Bank.Muni.727796_2018.epw,48.61,-112.38,residential,72769024137.csv
+Billings Logan Int,USA_MT_Billings.Logan.Int.726770_2018.epw,45.81,-108.54,residential,72677024033.csv
+Missoula Johnson Be,USA_MT_Missoula.Johnson.Be.727730_2018.epw,46.92,-114.09,residential,72773024153.csv
+Malmstrom Afhp,USA_MT_Malmstrom.Afhp.727755_2018.epw,47.5,-111.19,residential,72775524112.csv
+Mission Fld,USA_MT_Mission.Fld.726798_2018.epw,45.7,-110.45,residential,72679824150.csv
+Glasgow Intl Arpt,USA_MT_Glasgow.Intl.Arpt.727680_2018.epw,48.21,-106.62,residential,72768094008.csv
+Sidney Richland Muni,USA_MT_Sidney.Richland.Muni.727687_2018.epw,47.71,-104.18,residential,72768794028.csv
+Williston Sloulin F,USA_ND_Williston.Sloulin.F.727670_2018.epw,48.2,-103.64,residential,72768794028.csv
+Dickinson Muni,USA_ND_Dickinson.Muni.727645_2018.epw,46.8,-102.8,residential,72763024012.csv
+Monroe Airport,USA_NC_Monroe.Airport.723194_2018.epw,35.02,-80.62,residential,72319453872.csv
+Pitt Greenville,USA_NC_Pitt.Greenville.723065_2018.epw,35.64,-77.38,residential,72306513783.csv
+Fayetteville Rgnl G,USA_NC_Fayetteville.Rgnl.G.723035_2018.epw,34.99,-78.88,residential,72303593740.csv
+Frying Pan Shoals,USA_NC_Frying.Pan.Shoals.994040_2018.epw,33.48,-77.58,residential,72219103721.csv
+Charlotte Douglas,USA_NC_Charlotte.Douglas.723140_2018.epw,35.21,-80.94,residential,72314013881.csv
+Elizabeth City Cgas,USA_NC_Elizabeth.City.Cgas.746943_2018.epw,36.26,-76.18,residential,72307013786.csv
+Michael J Smith Fld,USA_NC_Michael.J.Smith.Fld.723037_2018.epw,34.73,-76.66,residential,72303793765.csv
+Northeastern Rgnl,USA_NC_Northeastern.Rgnl.723074_2018.epw,36.03,-76.57,residential,72307403703.csv
+Myrtle Beach Civ,USA_SC_Myrtle.Beach.Civ.747910_2018.epw,33.68,-78.92,residential,74791593718.csv
+Craven Co Rgnl,USA_NC_Craven.Co.Rgnl.723095_2018.epw,35.07,-77.05,residential,72309593719.csv
+Fort Bragg Simmons,USA_NC_Fort.Bragg.Simmons.746930_2018.epw,35.13,-78.94,residential,74693093737.csv
+Dare Co Rgnl,USA_NC_Dare.Co.Rgnl.723046_2018.epw,35.92,-75.7,residential,72304613766.csv
+Asheboro Rgnl,USA_NC_Asheboro.Rgnl.746935_2018.epw,35.65,-79.88,residential,74693503709.csv
+Jacksonville Awos,USA_NC_Jacksonville.Awos.723069_2018.epw,34.83,-77.61,residential,72306993753.csv
+Gastonia Muni,USA_NC_Gastonia.Muni.723147_2018.epw,35.2,-81.16,residential,72314753870.csv
+Seymour Johnson Afb,USA_NC_Seymour.Johnson.Afb.723066_2018.epw,35.34,-77.96,residential,72306613713.csv
+Pope Afb,USA_NC_Pope.Afb.723030_2018.epw,35.17,-79.03,residential,72303013714.csv
+Cape Hatteras,USA_NC_Cape.Hatteras.723040_2018.epw,35.27,-75.55,residential,72313993729.csv
+Moore Co,USA_NC_Moore.Co.723143_2018.epw,35.24,-79.38,residential,72314303720.csv
+Wilmington,USA_NC_Wilmington.723020_2018.epw,34.27,-77.9,residential,72302013748.csv
+New River Mcas,USA_NC_New.River.Mcas.723096_2018.epw,34.7,-77.43,residential,72309693727.csv
+Cherry Point Mcas,USA_NC_Cherry.Point.Mcas.723090_2018.epw,34.9,-76.88,residential,72309013754.csv
+Maxton,USA_NC_Maxton.723109_2018.epw,34.79,-79.37,residential,72310993782.csv
+Rocky Mount Wilson,USA_NC_Rocky.Mount.Wilson.723068_2018.epw,35.86,-77.89,residential,72306893759.csv
+Burlington Alamance,USA_NC_Burlington.Alamance.723174_2018.epw,36.05,-79.48,residential,72317493783.csv
+Hickory Rgnl,USA_NC_Hickory.Rgnl.723145_2018.epw,35.74,-81.39,residential,72301003810.csv
+Franklin Muni Jb Ros,USA_VA_Franklin.Muni.Jb.Ros.723083_2018.epw,36.7,-76.9,residential,72308313763.csv
+Asheville Municipal,USA_NC_Asheville.Municipal.723150_2018.epw,35.43,-82.54,residential,72315003812.csv
+Danville Rgnl,USA_VA_Danville.Rgnl.724106_2018.epw,36.57,-79.34,residential,72410613728.csv
+Knoxville Municipal,USA_TN_Knoxville.Municipal.723260_2018.epw,35.82,-83.99,residential,72326013891.csv
+Rutherfordton,USA_NC_Rutherfordton.723144_2018.epw,35.43,-81.93,residential,72314453890.csv
+Raleigh Raleigh Dur,USA_NC_Raleigh.Raleigh.Dur.723060_2018.epw,35.87,-78.79,residential,72306013722.csv
+Smith Reynolds,USA_NC_Smith.Reynolds.723193_2018.epw,36.13,-80.22,residential,72319393807.csv
+Suffolk Executive,USA_VA_Suffolk.Executive.724007_2018.epw,36.68,-76.6,residential,72400703719.csv
+Greensboro G High,USA_NC_Greensboro.G.High.723170_2018.epw,36.1,-79.94,residential,72317013723.csv
+Halifax Co,USA_NC_Halifax.Co.724008_2018.epw,36.44,-77.71,residential,72027803704.csv
+Hartnett County,USA_NC_Hartnett.County.746936_2018.epw,35.38,-78.73,residential,74693603712.csv
+Blue Ridge,USA_VA_Blue.Ridge.745985_2018.epw,36.63,-80.02,residential,74598563806.csv
+Twin County,USA_VA_Twin.County.724107_2018.epw,36.77,-80.82,residential,72410753895.csv
+Mecklenburg Brunswi,USA_VA_Mecklenburg.Brunswi.724118_2018.epw,36.69,-78.05,residential,72411893797.csv
+Ashe Co,USA_NC_Ashe.Co.723146_2018.epw,36.43,-81.42,residential,72314653892.csv
+Hettinger Muni,USA_ND_Hettinger.Muni.727584_2018.epw,46.01,-102.66,residential,72758494038.csv
+Buffalo,USA_SD_Buffalo.726627_2018.epw,45.6,-103.55,residential,72662794037.csv
+Bismarck Municipal,USA_ND_Bismarck.Municipal.727640_2018.epw,46.77,-100.75,residential,72764024011.csv
+Aberdeen Regional,USA_SD_Aberdeen.Regional.726590_2018.epw,45.45,-98.42,residential,72659014929.csv
+Mobridge Muni,USA_SD_Mobridge.Muni.726685_2018.epw,45.55,-100.41,residential,72668594052.csv
+Lidgerwood Ramos,USA_ND_Lidgerwood.Ramos.727534_2018.epw,46.1,-97.15,residential,72200454922.csv
+Jamestown Rgnl,USA_ND_Jamestown.Rgnl.727535_2018.epw,46.93,-98.68,residential,72753514919.csv
+Devils Lake Muni,USA_ND_Devils.Lake.Muni.727573_2018.epw,48.11,-98.9,residential,72757394928.csv
+Minot Afb,USA_ND_Minot.Afb.727675_2018.epw,48.43,-101.36,residential,72767594011.csv
+Grand Forks Intl,USA_ND_Grand.Forks.Intl.727576_2018.epw,47.95,-97.18,residential,72757594925.csv
+Minot Intl,USA_ND_Minot.Intl.727676_2018.epw,48.26,-101.28,residential,72767624013.csv
+Garrison,USA_ND_Garrison.727677_2018.epw,47.66,-101.44,residential,72767794041.csv
+Grand Forks Afb,USA_ND_Grand.Forks.Afb.727575_2018.epw,47.95,-97.4,residential,72757594925.csv
+Hastings Muni,USA_NE_Hastings.Muni.725525_2018.epw,40.6,-98.43,residential,72552594949.csv
+Norfolk Karl Stefan,USA_NE_Norfolk.Karl.Stefan.725560_2018.epw,41.98,-97.44,residential,72556014941.csv
+Searle Fld,USA_NE_Searle.Fld.725621_2018.epw,41.12,-101.77,residential,72562194063.csv
+Scottsbluff Heilig,USA_NE_Scottsbluff.Heilig.725660_2018.epw,41.87,-103.6,residential,72566024028.csv
+Broken Bow Muni,USA_NE_Broken.Bow.Muni.725555_2018.epw,41.44,-99.64,residential,72555594946.csv
+Alliance Muni,USA_NE_Alliance.Muni.725635_2018.epw,42.06,-102.8,residential,72563524044.csv
+The Oneill Muni J Ba,USA_NE_The.Oneill.Muni.J.Ba.725566_2018.epw,42.47,-98.68,residential,72556604957.csv
+Ainsworth Municipal,USA_NE_Ainsworth.Municipal.725556_2018.epw,42.58,-99.98,residential,72555694975.csv
+Kearney Muni,USA_NE_Kearney.Muni.725526_2018.epw,40.73,-99,residential,72552614905.csv
+Columbus Muni,USA_NE_Columbus.Muni.725565_2018.epw,41.45,-97.33,residential,72556594951.csv
+Chan Gurney Muni,USA_SD_Chan.Gurney.Muni.726525_2018.epw,42.92,-97.38,residential,72652594911.csv
+Valentine Amos,USA_NE_Valentine.Amos.725670_2018.epw,42.86,-100.55,residential,72567024032.csv
+Sidney Muni Amos,USA_NE_Sidney.Muni.Amos.725610_2018.epw,41.1,-102.99,residential,72561024030.csv
+Aurora Muni Al Pott,USA_NE_Aurora.Muni.Al.Pott.725513_2018.epw,40.89,-97.98,residential,72551304901.csv
+Fremont Muni,USA_NE_Fremont.Muni.725564_2018.epw,41.45,-96.52,residential,72556404924.csv
+Grand Island County,USA_NE_Grand.Island.County.725520_2018.epw,40.96,-98.31,residential,72552014935.csv
+North Platte Lee Bi,USA_NE_North.Platte.Lee.Bi.725620_2018.epw,41.12,-100.67,residential,72562024023.csv
+Lincoln Municipal,USA_NE_Lincoln.Municipal.725510_2018.epw,40.83,-96.76,residential,72551014939.csv
+Torrington Muni,USA_WY_Torrington.Muni.725763_2018.epw,42.07,-104.15,residential,72576394053.csv
+Manchester,USA_NH_Manchester.743945_2018.epw,42.93,-71.44,residential,74394514710.csv
+Skyhaven,USA_NH_Skyhaven.726056_2018.epw,43.28,-70.92,residential,72605654791.csv
+Laconia Muni,USA_NH_Laconia.Muni.726155_2018.epw,43.57,-71.42,residential,72615554736.csv
+Berlin Municipal,USA_NH_Berlin.Municipal.726160_2018.epw,44.58,-71.18,residential,72616094700.csv
+Lebanon Muni,USA_NH_Lebanon.Muni.726116_2018.epw,43.63,-72.31,residential,72611694765.csv
+Concord Municipal,USA_NH_Concord.Municipal.726050_2018.epw,43.2,-71.5,residential,72605014745.csv
+Hartness State,USA_VT_Hartness.State.726115_2018.epw,43.34,-72.52,residential,72611554740.csv
+Atlantic City Intl,USA_NJ_Atlantic.City.Intl.724070_2018.epw,39.46,-74.58,residential,72407093730.csv
+South Jersey Rgnl,USA_NJ_South.Jersey.Rgnl.724074_2018.epw,39.94,-74.84,residential,72407493780.csv
+Philadelphia Intl,USA_PA_Philadelphia.Intl.724080_2018.epw,39.87,-75.23,residential,72408013739.csv
+Cape May Co,USA_NJ_Cape.May.Co.745966_2018.epw,39.01,-74.9,residential,74596603726.csv
+Millville Muni,USA_NJ_Millville.Muni.724075_2018.epw,39.37,-75.08,residential,72407513735.csv
+Essex Co,USA_NJ_Essex.Co.724094_2018.epw,40.88,-74.28,residential,72409454743.csv
+Newark Intl Airport,USA_NJ_Newark.Intl.Airport.725020_2018.epw,40.68,-74.17,residential,72502014734.csv
+Monmouth Executive,USA_NJ_Monmouth.Executive.724084_2018.epw,40.19,-74.12,residential,72408454760.csv
+Teterboro,USA_NJ_Teterboro.725025_2018.epw,40.85,-74.06,residential,72502594741.csv
+Trenton Mercer,USA_NJ_Trenton.Mercer.724095_2018.epw,40.28,-74.81,residential,72409514792.csv
+Orange Co,USA_NY_Orange.Co.725015_2018.epw,41.51,-74.27,residential,72501504789.csv
+Allentown A Bethle,USA_PA_Allentown.A.Bethle.725170_2018.epw,40.65,-75.45,residential,72517014737.csv
+Roswell Industrial,USA_NM_Roswell.Industrial.722680_2018.epw,33.31,-104.54,residential,72268023009.csv
+White Sands,USA_NM_White.Sands.722690_2018.epw,32.38,-106.48,residential,72269593041.csv
+Cavern City Air Ter,USA_NM_Cavern.City.Air.Ter.722687_2018.epw,32.34,-104.26,residential,72268793033.csv
+Deming Muni,USA_NM_Deming.Muni.722725_2018.epw,32.26,-107.72,residential,72272523078.csv
+Winkler Co,USA_TX_Winkler.Co.722656_2018.epw,31.78,-103.2,residential,72265623040.csv
+Alamogordo White Sa,USA_NM_Alamogordo.White.Sa.722693_2018.epw,32.84,-105.98,residential,72269393097.csv
+Albuquerque Intl,USA_NM_Albuquerque.Intl.723650_2018.epw,35.04,-106.62,residential,72365023050.csv
+Cannon Afb,USA_NM_Cannon.Afb.722686_2018.epw,34.38,-103.32,residential,72268623008.csv
+Las Vegas Municipal,USA_NM_Las.Vegas.Municipal.723677_2018.epw,35.65,-105.14,residential,72367723054.csv
+Sierra Blanca Rgnl,USA_NM_Sierra.Blanca.Rgnl.722683_2018.epw,33.46,-105.53,residential,72268393083.csv
+Clayton Muni Amos,USA_NM_Clayton.Muni.Amos.723600_2018.epw,36.45,-103.15,residential,72360023051.csv
+St Johns Industrial,USA_AZ_St.Johns.Industrial.723754_2018.epw,34.52,-109.38,residential,72375493027.csv
+Santa Fe Co Muni,USA_NM_Santa.Fe.Co.Muni.723656_2018.epw,35.62,-106.09,residential,72365623049.csv
+Gallup Muni,USA_NM_Gallup.Muni.723627_2018.epw,35.51,-108.79,residential,72362723081.csv
+Four Corners Rgnl,USA_NM_Four.Corners.Rgnl.723658_2018.epw,36.74,-108.23,residential,72365823090.csv
+Clines Corners,USA_NM_Clines.Corners.722677_2018.epw,35,-105.66,residential,72267703027.csv
+Las Vegas Mccarran,USA_NV_Las.Vegas.Mccarran.723860_2018.epw,36.08,-115.16,residential,72386023169.csv
+Reno Cannon Intl,USA_NV_Reno.Cannon.Intl.724880_2018.epw,39.48,-119.77,residential,72488023185.csv
+Fallon Nas,USA_NV_Fallon.Nas.724885_2018.epw,39.42,-118.7,residential,72488593102.csv
+Elko Rgnl,USA_NV_Elko.Rgnl.725825_2018.epw,40.83,-115.79,residential,72582524121.csv
+Tonopah,USA_NV_Tonopah.724855_2018.epw,38.06,-117.09,residential,72485523153.csv
+Eureka Ramos,USA_NV_Eureka.Ramos.725824_2018.epw,39.6,-116.01,residential,72486023154.csv
+Winnemucca Muni,USA_NV_Winnemucca.Muni.725830_2018.epw,40.9,-117.81,residential,72583024128.csv
+Cedar City Rgnl,USA_UT_Cedar.City.Rgnl.724755_2018.epw,37.7,-113.1,residential,72475593129.csv
+Desert Rock,USA_NV_Desert.Rock.723870_2018.epw,36.62,-116.03,residential,72387003160.csv
+Derby Fld,USA_NV_Derby.Fld.725805_2018.epw,40.07,-118.57,residential,72580524172.csv
+Ely Arpt Yelland Fld,USA_NV_Ely.Arpt.Yelland.Fld.724860_2018.epw,39.3,-114.85,residential,72486023154.csv
+New York La Guardia,USA_NY_New.York.La.Guardia.725030_2018.epw,40.78,-73.88,residential,72503014732.csv
+Republic,USA_NY_Republic.744864_2018.epw,40.73,-73.42,residential,74486454787.csv
+Nyc Central Park,USA_NY_Nyc.Central.Park.725060_2018.epw,40.77,-73.97,residential,72505394728.csv
+New York John F Ke,USA_NY_New.York.John.F.Ke.744860_2018.epw,40.66,-73.8,residential,74486094789.csv
+Long Island Mac Art,USA_NY_Long.Island.Mac.Art.725035_2018.epw,40.79,-73.1,residential,72505004781.csv
+Westchester Co,USA_NY_Westchester.Co.725037_2018.epw,41.07,-73.71,residential,72503794745.csv
+Albany County Airpo,USA_NY_Albany.County.Airpo.725180_2018.epw,42.75,-73.8,residential,72518014735.csv
+Oswego Co,USA_NY_Oswego.Co.725146_2018.epw,43.35,-76.39,residential,72514654773.csv
+Dunkirk,USA_NY_Dunkirk.994250_2018.epw,42.48,-79.35,residential,74498914747.csv
+Elmira Corning Rgnl,USA_NY_Elmira.Corning.Rgnl.725156_2018.epw,42.16,-76.89,residential,72515614748.csv
+Binghamton Broome C,USA_NY_Binghamton.Broome.C.725150_2018.epw,42.21,-75.98,residential,72515004725.csv
+Dutchess Co,USA_NY_Dutchess.Co.725036_2018.epw,41.63,-73.88,residential,72503614757.csv
+Greater Buffalo Int,USA_NY_Greater.Buffalo.Int.725280_2018.epw,42.94,-78.74,residential,72528014733.csv
+Rochester Monroe Co,USA_NY_Rochester.Monroe.Co.725290_2018.epw,43.12,-77.68,residential,72529014768.csv
+Niagara Falls Intl,USA_NY_Niagara.Falls.Intl.725287_2018.epw,43.11,-78.95,residential,72528704724.csv
+Syracuse Hancock,USA_NY_Syracuse.Hancock.725190_2018.epw,43.11,-76.1,residential,72519014771.csv
+Penn Yan,USA_NY_Penn.Yan.725194_2018.epw,42.64,-77.06,residential,72519454778.csv
+Danbury Muni Arpt,USA_CT_Danbury.Muni.Arpt.725086_2018.epw,41.37,-73.48,residential,72508654734.csv
+Floyd Bennett Mem,USA_NY_Floyd.Bennett.Mem.725185_2018.epw,43.34,-73.61,residential,72522014750.csv
+Wellsville Muni,USA_NY_Wellsville.Muni.725157_2018.epw,42.11,-77.99,residential,72515754757.csv
+Bradford Rgnl,USA_PA_Bradford.Rgnl.725266_2018.epw,41.8,-78.64,residential,72526604751.csv
+Plattsburgh Intl,USA_NY_Plattsburgh.Intl.726225_2018.epw,44.65,-73.47,residential,72622564776.csv
+Sullivan Co Intl,USA_NY_Sullivan.Co.Intl.725145_2018.epw,41.7,-74.78,residential,72514554746.csv
+Adirondack Rgnl,USA_NY_Adirondack.Rgnl.726228_2018.epw,44.39,-74.21,residential,72622894740.csv
+Griffiss Airpark,USA_NY_Griffiss.Airpark.725196_2018.epw,43.23,-75.41,residential,72519664775.csv
+Watertown Intl,USA_NY_Watertown.Intl.726227_2018.epw,43.99,-76.02,residential,72622794790.csv
+Fort Drum Wheeler S,USA_NY_Fort.Drum.Wheeler.S.743700_2018.epw,44.05,-75.72,residential,74370014715.csv
+Massena Intl Richar,USA_NY_Massena.Intl.Richar.726223_2018.epw,44.94,-74.85,residential,72622394725.csv
+Rickenbacker Intl,USA_OH_Rickenbacker.Intl.724285_2018.epw,39.8,-82.92,residential,72428513812.csv
+Mid Ohio Valley Rgn,USA_WV_Mid.Ohio.Valley.Rgn.724273_2018.epw,39.35,-81.44,residential,72427303804.csv
+Lima Allen Co,USA_OH_Lima.Allen.Co.724298_2018.epw,40.71,-84.03,residential,72429804850.csv
+Mansfield Lahm Rgnl,USA_OH_Mansfield.Lahm.Rgnl.725246_2018.epw,40.82,-82.52,residential,72420014891.csv
+Ashtabula Co,USA_OH_Ashtabula.Co.725256_2018.epw,41.78,-80.7,residential,72525604857.csv
+Zanesville Muni,USA_OH_Zanesville.Muni.724286_2018.epw,39.94,-81.89,residential,72428693824.csv
+Wheeling Ohio Co,USA_WV_Wheeling.Ohio.Co.724275_2018.epw,40.18,-80.65,residential,72427514894.csv
+Harry Clever Fld,USA_OH_Harry.Clever.Fld.725224_2018.epw,40.47,-81.42,residential,72522404852.csv
+Dayton Wright Patte,USA_OH_Dayton.Wright.Patte.745700_2018.epw,39.83,-84.05,residential,74570013840.csv
+Airborne Airpark,USA_OH_Airborne.Airpark.724296_2018.epw,39.42,-83.82,residential,72429613841.csv
+Youngstown Muni,USA_OH_Youngstown.Muni.725250_2018.epw,41.25,-80.67,residential,72525014852.csv
+Marion Muni,USA_OH_Marion.Muni.725208_2018.epw,40.62,-83.06,residential,72520804855.csv
+Burke Lakefront,USA_OH_Burke.Lakefront.725245_2018.epw,41.52,-81.68,residential,72524504853.csv
+Dayton James M Cox,USA_OH_Dayton.James.M.Cox.724290_2018.epw,39.91,-84.22,residential,72429093815.csv
+Defiance Memorial,USA_OH_Defiance.Memorial.725254_2018.epw,41.34,-84.43,residential,72525404851.csv
+Ohio State Universi,USA_OH_Ohio.State.Universi.724288_2018.epw,40.08,-83.08,residential,72428804804.csv
+South Bass Island,USA_OH_South.Bass.Island.994340_2018.epw,41.62,-82.83,residential,72428704848.csv
+Fairfield Co,USA_OH_Fairfield.Co.724294_2018.epw,39.76,-82.66,residential,72429453844.csv
+Columbus Port Colum,USA_OH_Columbus.Port.Colum.724280_2018.epw,39.99,-82.88,residential,72428014821.csv
+Findlay,USA_OH_Findlay.725366_2018.epw,41.01,-83.67,residential,72536614825.csv
+Wayne Co,USA_OH_Wayne.Co.725216_2018.epw,40.88,-81.89,residential,72521604842.csv
+Lorain Co Rgnl,USA_OH_Lorain.Co.Rgnl.725214_2018.epw,41.34,-82.18,residential,72521404849.csv
+Toledo Express,USA_OH_Toledo.Express.725360_2018.epw,41.59,-83.8,residential,72536094830.csv
+Cleveland,USA_OH_Cleveland.725240_2018.epw,41.41,-81.85,residential,72524014820.csv
+Dayton Wright Brothe,USA_OH_Dayton.Wright.Brothe.724276_2018.epw,39.59,-84.23,residential,72427653859.csv
+Akron Akron Canton,USA_OH_Akron.Akron.Canton.725210_2018.epw,40.92,-81.44,residential,72521014895.csv
+Metcalf Fld,USA_OH_Metcalf.Fld.724287_2018.epw,41.56,-83.48,residential,72428704848.csv
+Vance Afb,USA_OK_Vance.Afb.723535_2018.epw,36.34,-97.99,residential,72353513909.csv
+Mc Alester Rgnl,USA_OK_Mc.Alester.Rgnl.723566_2018.epw,34.9,-95.78,residential,72356693950.csv
+Clinton Sherman,USA_OK_Clinton.Sherman.723526_2018.epw,35.34,-99.2,residential,72352603932.csv
+Ardmore Downtown Exe,USA_OK_Ardmore.Downtown.Exe.723529_2018.epw,34.15,-97.12,residential,A0000453929.csv
+Fort Sill,USA_OK_Fort.Sill.723550_2018.epw,34.65,-98.4,residential,72355013945.csv
+Oklahoma City Wiley,USA_OK_Oklahoma.City.Wiley.723544_2018.epw,35.53,-97.65,residential,72354403954.csv
+Muskogee Davis Fld,USA_OK_Muskogee.Davis.Fld.723556_2018.epw,35.66,-95.36,residential,72355693953.csv
+Cox Fld,USA_TX_Cox.Fld.722587_2018.epw,33.64,-95.45,residential,72258793955.csv
+Norman Max Westheim,USA_OK_Norman.Max.Westheim.723570_2018.epw,35.24,-97.45,residential,72357003948.csv
+Lawton Municipal,USA_OK_Lawton.Municipal.723575_2018.epw,34.57,-98.42,residential,72357503950.csv
+Tulsa Intl Arpt Aw,USA_OK_Tulsa.Intl.Arpt.Aw.723560_2018.epw,36.2,-95.89,residential,72356013968.csv
+Richard Lloyd Jones,USA_OK_Richard.Lloyd.Jones.723564_2018.epw,36.04,-95.98,residential,72356453908.csv
+Gage Shattuck,USA_OK_Gage.Shattuck.723527_2018.epw,36.3,-99.78,residential,72215253957.csv
+Oklahoma City W Ro,USA_OK_Oklahoma.City.W.Ro.723530_2018.epw,35.39,-97.6,residential,72353013967.csv
+Altus Afb,USA_OK_Altus.Afb.723520_2018.epw,34.66,-99.27,residential,72352013902.csv
+Childress Municipal,USA_TX_Childress.Municipal.723604_2018.epw,34.43,-100.29,residential,72366023007.csv
+Wichita Falls Sheps,USA_TX_Wichita.Falls.Sheps.723510_2018.epw,33.98,-98.49,residential,72351013966.csv
+Ponca City Muni,USA_OK_Ponca.City.Muni.723546_2018.epw,36.73,-97.1,residential,72453013969.csv
+Hobart Muni,USA_OK_Hobart.Muni.723525_2018.epw,35.01,-99.05,residential,72352593986.csv
+Stillwater Rgnl,USA_OK_Stillwater.Rgnl.723545_2018.epw,36.16,-97.09,residential,72354503965.csv
+Guthrie Muni,USA_OK_Guthrie.Muni.723537_2018.epw,35.85,-97.42,residential,72353753913.csv
+Tinker Afb,USA_OK_Tinker.Afb.723540_2018.epw,35.42,-97.38,residential,72354013919.csv
+Frederick Muni,USA_OK_Frederick.Muni.723528_2018.epw,34.35,-98.98,residential,72352803981.csv
+Hutchinson Co,USA_TX_Hutchinson.Co.723635_2018.epw,35.7,-101.39,residential,72363503024.csv
+Corvallis Muni,USA_OR_Corvallis.Muni.726945_2018.epw,44.5,-123.29,residential,72694524202.csv
+Aurora State,USA_OR_Aurora.State.726959_2018.epw,45.25,-122.77,residential,72695994281.csv
+Astoria Clatsop,USA_OR_Astoria.Clatsop.727910_2018.epw,46.16,-123.88,residential,72791094224.csv
+Scappoose Industrial,USA_OR_Scappoose.Industrial.726836_2018.epw,45.77,-122.86,residential,72683604201.csv
+North Bend Muni,USA_OR_North.Bend.Muni.726917_2018.epw,43.42,-124.25,residential,72691724284.csv
+Roseburg Rgnl,USA_OR_Roseburg.Rgnl.726904_2018.epw,43.24,-123.36,residential,72690424231.csv
+Medford Jackson Cou,USA_OR_Medford.Jackson.Cou.725970_2018.epw,42.39,-122.87,residential,72597024225.csv
+Sexton Summit,USA_OR_Sexton.Summit.725975_2018.epw,42.62,-123.38,residential,72597524235.csv
+Eugene Mahlon Sweet,USA_OR_Eugene.Mahlon.Sweet.726930_2018.epw,44.13,-123.21,residential,72693024221.csv
+Newport State Beach,USA_OR_Newport.State.Beach.994280_2018.epw,44.62,-124.07,residential,72694524202.csv
+Salem Mcnary,USA_OR_Salem.Mcnary.726940_2018.epw,44.91,-123,residential,72694024232.csv
+Portland Intl Arpt,USA_OR_Portland.Intl.Arpt.726980_2018.epw,45.59,-122.6,residential,72698024229.csv
+Portland Hillsboro,USA_OR_Portland.Hillsboro.726986_2018.epw,45.54,-122.95,residential,72698694261.csv
+Mc Minnville Muni,USA_OR_Mc.Minnville.Muni.726881_2018.epw,45.2,-123.13,residential,72688194273.csv
+Baker City Muni,USA_OR_Baker.City.Muni.726886_2018.epw,44.84,-117.81,residential,72688624130.csv
+Roberts Fld,USA_OR_Roberts.Fld.726835_2018.epw,44.25,-121.15,residential,72692024230.csv
+Columbia Gorge Rgnl,USA_OR_Columbia.Gorge.Rgnl.726988_2018.epw,45.62,-121.17,residential,72698824219.csv
+Burns Muni Amos,USA_OR_Burns.Muni.Amos.726830_2018.epw,43.59,-118.95,residential,72683094185.csv
+Klamath Falls,USA_OR_Klamath.Falls.725895_2018.epw,42.15,-121.72,residential,72589594236.csv
+Hermiston Muni,USA_OR_Hermiston.Muni.726883_2018.epw,45.83,-119.26,residential,72688304113.csv
+Pendleton Municipal,USA_OR_Pendleton.Municipal.726880_2018.epw,45.7,-118.83,residential,72688024155.csv
+La Grande Union Co,USA_OR_La.Grande.Union.Co.726884_2018.epw,45.29,-118.01,residential,72688424148.csv
+Doylestown,USA_PA_Doylestown.725113_2018.epw,40.33,-75.12,residential,72511354786.csv
+Pottstown Limerick,USA_PA_Pottstown.Limerick.725109_2018.epw,40.24,-75.56,residential,72510954782.csv
+Willow Grove Nas Jr,USA_PA_Willow.Grove.Nas.Jr.724086_2018.epw,40.2,-75.15,residential,72511354786.csv
+Northeast Philadelph,USA_PA_Northeast.Philadelph.724085_2018.epw,40.08,-75.01,residential,72408594732.csv
+Allegheny Co,USA_PA_Allegheny.Co.725205_2018.epw,40.36,-79.92,residential,72520514762.csv
+Butler Co Scholter F,USA_PA_Butler.Co.Scholter.F.725124_2018.epw,40.78,-79.94,residential,72512464705.csv
+Greater Pittsburgh I,USA_PA_Greater.Pittsburgh.I.725200_2018.epw,40.5,-80.23,residential,72520094823.csv
+Altoona Blair Co,USA_PA_Altoona.Blair.Co.725126_2018.epw,40.3,-78.32,residential,72512614736.csv
+Reading Rgnl Carl,USA_PA_Reading.Rgnl.Carl.725103_2018.epw,40.37,-75.96,residential,72510314712.csv
+John Murtha Johnsto,USA_PA_John.Murtha.Johnsto.725127_2018.epw,40.3,-78.83,residential,72512704726.csv
+University Park,USA_PA_University.Park.725128_2018.epw,40.85,-77.84,residential,72511954792.csv
+Venango Rgnl,USA_PA_Venango.Rgnl.725267_2018.epw,41.44,-79.85,residential,72526794868.csv
+Williamsport Lycomi,USA_PA_Williamsport.Lycomi.725140_2018.epw,41.24,-76.92,residential,72514014778.csv
+Port Meadville,USA_PA_Port.Meadville.725104_2018.epw,41.63,-80.22,residential,72510404843.csv
+Harrisburg Capital,USA_PA_Harrisburg.Capital.725118_2018.epw,40.22,-76.85,residential,72511814751.csv
+Harrisburg Intl,USA_PA_Harrisburg.Intl.725115_2018.epw,40.19,-76.76,residential,72399014711.csv
+Erie Intl Airport,USA_PA_Erie.Intl.Airport.725260_2018.epw,42.08,-80.18,residential,72526014860.csv
+Du Bois Jefferson C,USA_PA_Du.Bois.Jefferson.C.725125_2018.epw,41.18,-78.9,residential,72512504787.csv
+Indiana Co,USA_PA_Indiana.Co.725175_2018.epw,40.63,-79.1,residential,72517564706.csv
+Wilkes Barre Scrant,USA_PA_Wilkes.Barre.Scrant.725130_2018.epw,41.34,-75.73,residential,72513014777.csv
+Lancaster,USA_PA_Lancaster.725116_2018.epw,40.12,-76.29,residential,72511654737.csv
+Pocono Mountains Mun,USA_PA_Pocono.Mountains.Mun.725434_2018.epw,41.14,-75.38,residential,72543454789.csv
+Washington Co,USA_PA_Washington.Co.725117_2018.epw,40.14,-80.28,residential,72511704827.csv
+Clearfield Lawrence,USA_PA_Clearfield.Lawrence.725119_2018.epw,41.05,-78.41,residential,72511954792.csv
+Providence Green St,USA_RI_Providence.Green.St.725070_2018.epw,41.72,-71.43,residential,72507014765.csv
+Newport,USA_RI_Newport.725079_2018.epw,41.53,-71.28,residential,72507914787.csv
+North Central State,USA_CT_North.Central.State.725054_2018.epw,41.92,-71.48,residential,72505464710.csv
+Block Island,USA_RI_Block.Island.725058_2018.epw,41.17,-71.58,residential,72505894793.csv
+Greenwood Co,USA_SC_Greenwood.Co.723124_2018.epw,34.25,-82.16,residential,72312453874.csv
+Orangeburg Muni,USA_SC_Orangeburg.Muni.723115_2018.epw,33.46,-80.86,residential,72311553854.csv
+Beaufort Mcas,USA_SC_Beaufort.Mcas.722085_2018.epw,32.48,-80.72,residential,72208593831.csv
+Charleston Muni,USA_SC_Charleston.Muni.722080_2018.epw,32.9,-80.04,residential,72208013880.csv
+Rock Hill York Co,USA_SC_Rock.Hill.York.Co.723117_2018.epw,34.99,-81.06,residential,72311753871.csv
+Shaw Afb Sumter,USA_SC_Shaw.Afb.Sumter.747900_2018.epw,33.97,-80.48,residential,74790013849.csv
+Florence Rgnl,USA_SC_Florence.Rgnl.723106_2018.epw,34.19,-79.73,residential,72310613744.csv
+Columbia Owens Apt,USA_SC_Columbia.Owens.Apt.723104_2018.epw,33.97,-81,residential,72310453867.csv
+Greenville Greenvil,USA_SC_Greenville.Greenvil.723120_2018.epw,34.9,-82.22,residential,72312003870.csv
+Columbia Metro,USA_SC_Columbia.Metro.723100_2018.epw,33.94,-81.12,residential,72310013883.csv
+Oconee Co Rgnl,USA_SC_Oconee.Co.Rgnl.723118_2018.epw,34.67,-82.89,residential,72311853850.csv
+Mitchell Muni,USA_SD_Mitchell.Muni.726545_2018.epw,43.78,-98.04,residential,72654594950.csv
+Winner,USA_SD_Winner.726518_2018.epw,43.39,-99.84,residential,72651894990.csv
+Philip,USA_SD_Philip.726516_2018.epw,44.05,-101.6,residential,72651624024.csv
+Huron Huron Regiona,USA_SD_Huron.Huron.Regiona.726540_2018.epw,44.39,-98.23,residential,72654014936.csv
+Brookings Rgnl,USA_SD_Brookings.Rgnl.726515_2018.epw,44.3,-96.8,residential,72651594902.csv
+Chamberlain Amos,USA_SD_Chamberlain.Amos.726530_2018.epw,43.77,-99.32,residential,72653094943.csv
+Ellsworth Afb,USA_SD_Ellsworth.Afb.726625_2018.epw,44.15,-103.1,residential,72662524006.csv
+Watertown Muni,USA_SD_Watertown.Muni.726546_2018.epw,44.93,-97.15,residential,72654614946.csv
+Custer County,USA_SD_Custer.County.726514_2018.epw,43.73,-103.63,residential,72651494032.csv
+Pierre Rgnl,USA_SD_Pierre.Rgnl.726686_2018.epw,44.38,-100.29,residential,72651894990.csv
+Sioux Falls Foss Fi,USA_SD_Sioux.Falls.Foss.Fi.726510_2018.epw,43.58,-96.75,residential,72651014944.csv
+Pine Ridge,USA_SD_Pine.Ridge.726517_2018.epw,43.02,-102.52,residential,72651794039.csv
+Rapid City Regional,USA_SD_Rapid.City.Regional.726620_2018.epw,44.05,-103.05,residential,72662024090.csv
+Sisseton Muni Arpt,USA_SD_Sisseton.Muni.Arpt.726519_2018.epw,45.67,-96.99,residential,72651994993.csv
+Mc Kellar Sipes Rgn,USA_TN_Mc.Kellar.Sipes.Rgn.723346_2018.epw,35.59,-88.92,residential,72334603811.csv
+Dyersburg Muni,USA_TN_Dyersburg.Muni.723347_2018.epw,36,-89.4,residential,72334703809.csv
+Oak Ridge,USA_TN_Oak.Ridge.723246_2018.epw,36.02,-84.23,residential,72326013891.csv
+Nashville Metropoli,USA_TN_Nashville.Metropoli.723270_2018.epw,36.12,-86.69,residential,72327013897.csv
+Crossville Mem Whit,USA_TN_Crossville.Mem.Whit.723265_2018.epw,35.95,-85.09,residential,72325003847.csv
+Tri Cities Rgnl,USA_TN_Tri.Cities.Rgnl.723183_2018.epw,36.48,-82.4,residential,72335013877.csv
+Virginia Highlands,USA_VA_Virginia.Highlands.724058_2018.epw,36.69,-82.03,residential,72405853818.csv
+Huntsville,USA_TX_Huntsville.722447_2018.epw,30.75,-95.59,residential,72244753903.csv
+Angelina Co,USA_TX_Angelina.Co.722446_2018.epw,31.23,-94.75,residential,72244693987.csv
+Aransas Co,USA_TX_Aransas.Co.722524_2018.epw,28.08,-97.05,residential,72252412972.csv
+Stinson Muni,USA_TX_Stinson.Muni.722523_2018.epw,29.34,-98.47,residential,72252312970.csv
+Suger Land Rgnl,USA_TX_Suger.Land.Rgnl.722543_2018.epw,29.62,-95.66,residential,72254312977.csv
+Austin Mueller Muni,USA_TX_Austin.Mueller.Muni.722540_2018.epw,30.18,-97.68,residential,72254013904.csv
+Beeville Chase Naas,USA_TX_Beeville.Chase.Naas.722556_2018.epw,28.37,-97.67,residential,72039100127.csv
+Killeen Muni Awos,USA_TX_Killeen.Muni.Awos.722575_2018.epw,31.09,-97.69,residential,72257503972.csv
+San Antonio Intl,USA_TX_San.Antonio.Intl.722530_2018.epw,29.53,-98.46,residential,72253012921.csv
+Waco Rgnl,USA_TX_Waco.Rgnl.722560_2018.epw,31.61,-97.23,residential,72256013959.csv
+Brazoria Co,USA_TX_Brazoria.Co.722527_2018.epw,29.11,-95.46,residential,72252712976.csv
+Easterwood Fld,USA_TX_Easterwood.Fld.722445_2018.epw,30.59,-96.36,residential,74746003904.csv
+Kingsville Nas,USA_TX_Kingsville.Nas.722516_2018.epw,27.5,-97.82,residential,72251612928.csv
+San Marcos Muni,USA_TX_San.Marcos.Muni.722539_2018.epw,29.89,-97.85,residential,72253912979.csv
+Palacios Muni,USA_TX_Palacios.Muni.722555_2018.epw,28.73,-96.25,residential,72255512935.csv
+Brownsville Intl,USA_TX_Brownsville.Intl.722500_2018.epw,25.91,-97.43,residential,72250012919.csv
+Houston Ellington,USA_TX_Houston.Ellington.722436_2018.epw,29.61,-95.16,residential,72059400188.csv
+Fayette Rgnl Air Ctr,USA_TX_Fayette.Rgnl.Air.Ctr.722554_2018.epw,29.91,-96.95,residential,72211353979.csv
+New Braunfels Muni,USA_TX_New.Braunfels.Muni.722416_2018.epw,29.71,-98.05,residential,72241612971.csv
+Robert Gray Aaf,USA_TX_Robert.Gray.Aaf.722576_2018.epw,31.07,-97.83,residential,72257603902.csv
+Victoria Victoria R,USA_TX_Victoria.Victoria.R.722550_2018.epw,28.86,-96.93,residential,72255012912.csv
+Alice Intl,USA_TX_Alice.Intl.722517_2018.epw,27.74,-98.03,residential,72251712932.csv
+Mc Gregor Executive,USA_TX_Mc.Gregor.Executive.722563_2018.epw,31.49,-97.3,residential,72256353952.csv
+Galveston,USA_TX_Galveston.722420_2018.epw,29.27,-94.86,residential,72242012923.csv
+Port Arthur Jeffers,USA_TX_Port.Arthur.Jeffers.722410_2018.epw,29.95,-94.02,residential,72241012917.csv
+Houston Intercontin,USA_TX_Houston.Intercontin.722430_2018.epw,29.99,-95.36,residential,72243012960.csv
+Mc Allen Miller Int,USA_TX_Mc.Allen.Miller.Int.722506_2018.epw,26.18,-98.24,residential,72250612959.csv
+Draughon Miller Cen,USA_TX_Draughon.Miller.Cen.722577_2018.epw,31.15,-97.4,residential,72257793984.csv
+Montgomery Co,USA_TX_Montgomery.Co.722444_2018.epw,30.35,-95.41,residential,72244453902.csv
+Corpus Christi Int,USA_TX_Corpus.Christi.Int.722510_2018.epw,27.77,-97.51,residential,72251012924.csv
+Austin Camp Mabry,USA_TX_Austin.Camp.Mabry.722544_2018.epw,30.32,-97.77,residential,72254413958.csv
+Houston Dw Hooks,USA_TX_Houston.Dw.Hooks.722429_2018.epw,30.06,-95.55,residential,72242953910.csv
+Valley Intl,USA_TX_Valley.Intl.722505_2018.epw,26.23,-97.65,residential,72250512904.csv
+Georgetown Muni,USA_TX_Georgetown.Muni.722547_2018.epw,30.68,-97.67,residential,72054200166.csv
+Randolph Afb,USA_TX_Randolph.Afb.722536_2018.epw,29.53,-98.28,residential,72253612911.csv
+Kimble Co,USA_TX_Kimble.Co.747400_2018.epw,30.51,-99.77,residential,74740013973.csv
+Cotulla Lasalle Co,USA_TX_Cotulla.Lasalle.Co.722526_2018.epw,28.46,-99.22,residential,72252612947.csv
+Laughlin Afb,USA_TX_Laughlin.Afb.722615_2018.epw,29.36,-100.78,residential,72261522001.csv
+Hondo Muni,USA_TX_Hondo.Muni.722533_2018.epw,29.36,-99.17,residential,72253312962.csv
+Del Rio Intl,USA_TX_Del.Rio.Intl.722610_2018.epw,29.37,-100.92,residential,72261022010.csv
+Laredo Intl Airport,USA_TX_Laredo.Intl.Airport.722520_2018.epw,27.55,-99.47,residential,72252012907.csv
+Burnet Muni Kate Cr,USA_TX_Burnet.Muni.Kate.Cr.722542_2018.epw,30.74,-98.24,residential,72254203999.csv
+Stephenville Clark,USA_TX_Stephenville.Clark.722600_2018.epw,32.22,-98.18,residential,72260003969.csv
+Longview,USA_TX_Longview.722470_2018.epw,32.39,-94.71,residential,72247003901.csv
+Collin Co Rgnl,USA_TX_Collin.Co.Rgnl.722541_2018.epw,33.18,-96.59,residential,72254153914.csv
+Denton Muni,USA_TX_Denton.Muni.722589_2018.epw,33.21,-97.2,residential,72258903991.csv
+Dallas Love Fld,USA_TX_Dallas.Love.Fld.722583_2018.epw,32.85,-96.85,residential,72259903971.csv
+Dallas Hensley Field Nas,USA_TX_Dallas.Hensley.Field.Nas.722585_2018.epw,32.73,-96.97,residential,72259903971.csv
+Tyler Pounds Rgnl,USA_TX_Tyler.Pounds.Rgnl.722448_2018.epw,32.35,-95.4,residential,72244813972.csv
+Mineral Wells Muni,USA_TX_Mineral.Wells.Muni.722597_2018.epw,32.78,-98.06,residential,72259793985.csv
+Terrell Muni,USA_TX_Terrell.Muni.722489_2018.epw,32.71,-96.27,residential,72248953911.csv
+Arlington Muni,USA_TX_Arlington.Muni.722479_2018.epw,32.66,-97.09,residential,72247953907.csv
+A L Mangham Jr Rgnl,USA_TX_A.L.Mangham.Jr.Rgnl.722499_2018.epw,31.58,-94.7,residential,72249953948.csv
+C David Campbell Fld,USA_TX_C.David.Campbell.Fld.722469_2018.epw,32.03,-96.4,residential,72246953912.csv
+Fort Worth Meacham,USA_TX_Fort.Worth.Meacham.722596_2018.epw,32.82,-97.36,residential,74739013961.csv
+Fort Worth Alliance,USA_TX_Fort.Worth.Alliance.722594_2018.epw,32.97,-97.32,residential,72259453909.csv
+Odessa Schlemeyer Fl,USA_TX_Odessa.Schlemeyer.Fl.722648_2018.epw,31.92,-102.39,residential,72264803031.csv
+Abilene Municipal,USA_TX_Abilene.Municipal.722660_2018.epw,32.41,-99.68,residential,72266013962.csv
+Lubbock Lubbock Int,USA_TX_Lubbock.Lubbock.Int.722670_2018.epw,33.67,-101.82,residential,72267023042.csv
+Marfa Municipal,USA_TX_Marfa.Municipal.722640_2018.epw,30.37,-104.02,residential,72264093035.csv
+San Angelo Mathis,USA_TX_San.Angelo.Mathis.722630_2018.epw,31.35,-100.49,residential,72263023034.csv
+Pine Springs Guadalu,USA_TX_Pine.Springs.Guadalu.722620_2018.epw,31.83,-104.81,residential,72262023055.csv
+Midland Midland Reg,USA_TX_Midland.Midland.Reg.722650_2018.epw,31.93,-102.21,residential,72265023023.csv
+El Paso Intl Arpt,USA_TX_El.Paso.Intl.Arpt.722700_2018.epw,31.81,-106.38,residential,72270023044.csv
+Abilene Dyess Afb,USA_TX_Abilene.Dyess.Afb.690190_2018.epw,32.43,-99.85,residential,72096513910.csv
+Fort Stockton Pecos,USA_TX_Fort.Stockton.Pecos.722618_2018.epw,30.92,-102.92,residential,72261823091.csv
+Amarillo Intl,USA_TX_Amarillo.Intl.723630_2018.epw,35.22,-101.71,residential,72363023047.csv
+Clovis Muni,USA_NM_Clovis.Muni.722689_2018.epw,34.43,-103.07,residential,72268923077.csv
+Dalhart Municipal,USA_TX_Dalhart.Municipal.722636_2018.epw,36.02,-102.55,residential,74736093042.csv
+St George Muni,USA_UT_St.George.Muni.724754_2018.epw,37.09,-113.58,residential,72475423186.csv
+Hill Afb,USA_UT_Hill.Afb.725755_2018.epw,41.12,-111.97,residential,72575524101.csv
+Price Carbon County,USA_UT_Price.Carbon.County.724700_2018.epw,39.55,-110.75,residential,72470093141.csv
+Canyonlands Fld,USA_UT_Canyonlands.Fld.724776_2018.epw,38.76,-109.75,residential,72477693075.csv
+Provo Muni,USA_UT_Provo.Muni.725724_2018.epw,40.22,-111.72,residential,72572024127.csv
+Salt Lake City Intl,USA_UT_Salt.Lake.City.Intl.725720_2018.epw,40.79,-111.97,residential,72572024127.csv
+Wendover Af Aux F,USA_UT_Wendover.Af.Aux.F.725810_2018.epw,40.72,-114.02,residential,72581024193.csv
+Page Muni Amos,USA_AZ_Page.Muni.Amos.723710_2018.epw,36.93,-111.45,residential,72371003162.csv
+Ogden Hinckley Muni,USA_UT_Ogden.Hinckley.Muni.725750_2018.epw,41.2,-112.01,residential,72575024126.csv
+Vernal,USA_UT_Vernal.725705_2018.epw,40.44,-109.51,residential,72570594030.csv
+Accomack Co,USA_VA_Accomack.Co.724026_2018.epw,37.65,-75.75,residential,72402603716.csv
+Charlottesville Alb,USA_VA_Charlottesville.Alb.724016_2018.epw,38.14,-78.45,residential,72401693736.csv
+Ingalls Fld,USA_VA_Ingalls.Fld.724115_2018.epw,37.95,-79.83,residential,72411593757.csv
+Farmville Rgnl,USA_VA_Farmville.Rgnl.724017_2018.epw,37.36,-78.43,residential,72401703707.csv
+Lynchburg Mun P G,USA_VA_Lynchburg.Mun.P.G.724100_2018.epw,37.34,-79.21,residential,72410013733.csv
+Shenandoah Valley Rg,USA_VA_Shenandoah.Valley.Rg.724105_2018.epw,38.26,-78.88,residential,72410593760.csv
+Mercer Co,USA_WV_Mercer.Co.724125_2018.epw,37.3,-81.21,residential,72412503859.csv
+Roanoke Municipal,USA_VA_Roanoke.Municipal.724110_2018.epw,37.32,-79.97,residential,72411013741.csv
+Shannon,USA_VA_Shannon.724033_2018.epw,38.27,-77.44,residential,72403303706.csv
+Richmond Byrd Field,USA_VA_Richmond.Byrd.Field.724010_2018.epw,37.51,-77.32,residential,72401013740.csv
+Norfolk Intl Arpt,USA_VA_Norfolk.Intl.Arpt.723080_2018.epw,36.9,-76.19,residential,72308013737.csv
+Dinwiddie Co,USA_VA_Dinwiddie.Co.724014_2018.epw,37.18,-77.5,residential,72401493714.csv
+Culpeper Rgnl,USA_VA_Culpeper.Rgnl.723098_2018.epw,38.53,-77.85,residential,72309893798.csv
+Hanover Co Muni,USA_VA_Hanover.Co.Muni.723084_2018.epw,37.71,-77.44,residential,72308493775.csv
+Davison Aaf,USA_VA_Davison.Aaf.724037_2018.epw,38.72,-77.32,residential,72403793728.csv
+Virginia Tech Arpt,USA_VA_Virginia.Tech.Arpt.724113_2018.epw,37.21,-80.4,residential,72411353881.csv
+Dublin New Riv Vlly,USA_VA_Dublin.New.Riv.Vlly.724116_2018.epw,37.14,-80.67,residential,72411613868.csv
+Newport News Willia,USA_VA_Newport.News.Willia.723086_2018.epw,37.13,-76.49,residential,72308693741.csv
+Louisa Co Freeman Fl,USA_VA_Louisa.Co.Freeman.Fl.723114_2018.epw,38.01,-77.97,residential,72311403715.csv
+Langley Afb Hampton,USA_VA_Langley.Afb.Hampton.745980_2018.epw,37.08,-76.35,residential,74598013702.csv
+Manassas Rgnl Davis,USA_VA_Manassas.Rgnl.Davis.724036_2018.epw,38.72,-77.5,residential,72403093738.csv
+Norfolk Ns,USA_VA_Norfolk.Ns.723085_2018.epw,36.93,-76.28,residential,72308513750.csv
+Mountain Empire,USA_VA_Mountain.Empire.724056_2018.epw,36.9,-81.34,residential,72405663805.csv
+Wakefield Muni,USA_VA_Wakefield.Muni.724019_2018.epw,36.98,-77.01,residential,72401993773.csv
+Chesapeake,USA_VA_Chesapeake.994020_2018.epw,36.9,-75.72,residential,72307513769.csv
+Burlington Intl,USA_VT_Burlington.Intl.726170_2018.epw,44.47,-73.15,residential,72617014742.csv
+W H Morse State,USA_VT_W.H.Morse.State.726166_2018.epw,42.89,-73.25,residential,72616654781.csv
+Morrisville Stowe St,USA_VT_Morrisville.Stowe.St.726114_2018.epw,44.53,-72.61,residential,72611454771.csv
+Mt Washington Rgnl,USA_NH_Mt.Washington.Rgnl.726164_2018.epw,44.37,-71.54,residential,72616454728.csv
+Edward F Knapp State,USA_VT_Edward.F.Knapp.State.726145_2018.epw,44.2,-72.58,residential,72614594705.csv
+Rutland State,USA_VT_Rutland.State.725165_2018.epw,43.53,-72.94,residential,72516594737.csv
+William R Fairchild,USA_WA_William.R.Fairchild.727885_2018.epw,48.12,-123.5,residential,72788594266.csv
+Pearson Fld,USA_WA_Pearson.Fld.727918_2018.epw,45.62,-122.66,residential,72791894298.csv
+Bowerman,USA_WA_Bowerman.727923_2018.epw,46.97,-123.94,residential,72792394225.csv
+Snohomish Co,USA_WA_Snohomish.Co.727937_2018.epw,47.91,-122.28,residential,72793724222.csv
+West Point Ls,USA_WA_West.Point.Ls.994350_2018.epw,47.67,-122.43,residential,72793524234.csv
+Renton Muni,USA_WA_Renton.Muni.727934_2018.epw,47.49,-122.21,residential,72793494248.csv
+Bremerton National,USA_WA_Bremerton.National.727928_2018.epw,47.49,-122.76,residential,72792894263.csv
+Olympia,USA_WA_Olympia.727920_2018.epw,46.97,-122.9,residential,72792024227.csv
+Sanderson Fld,USA_WA_Sanderson.Fld.727925_2018.epw,47.24,-123.15,residential,72792594227.csv
+Fort Lewis Gray Aaf,USA_WA_Fort.Lewis.Gray.Aaf.742071_2018.epw,47.12,-122.55,residential,74206024207.csv
+Friday Harbor,USA_WA_Friday.Harbor.727985_2018.epw,48.52,-123.02,residential,72798594276.csv
+Bellingham Intl,USA_WA_Bellingham.Intl.727976_2018.epw,48.79,-122.54,residential,72797624217.csv
+Moses Lake Grant Co,USA_WA_Moses.Lake.Grant.Co.727827_2018.epw,47.21,-119.32,residential,72782724110.csv
+Hanford,USA_WA_Hanford.727840_2018.epw,46.57,-119.6,residential,72784524163.csv
+Pangborn Mem,USA_WA_Pangborn.Mem.727825_2018.epw,47.4,-120.21,residential,72782594239.csv
+Walla Walla Rgnl,USA_WA_Walla.Walla.Rgnl.727846_2018.epw,46.1,-118.29,residential,72784624160.csv
+Tri Cities,USA_WA_Tri.Cities.727845_2018.epw,46.27,-119.12,residential,72784524163.csv
+Bowers Fld,USA_WA_Bowers.Fld.727883_2018.epw,47.03,-120.53,residential,72788324220.csv
+Fairchild Afb,USA_WA_Fairchild.Afb.727855_2018.epw,47.62,-117.65,residential,72785524114.csv
+Felts Fld,USA_WA_Felts.Fld.727856_2018.epw,47.68,-117.32,residential,72785694176.csv
+Yakima Air Terminal,USA_WA_Yakima.Air.Terminal.727810_2018.epw,46.56,-120.53,residential,72781024243.csv
+Omak,USA_WA_Omak.727890_2018.epw,48.46,-119.52,residential,72789094197.csv
+Deer Park Arpt,USA_WA_Deer.Park.Arpt.727854_2018.epw,47.97,-117.42,residential,72785694176.csv
+Alexander Fld South,USA_WI_Alexander.Fld.South.726452_2018.epw,44.36,-89.84,residential,72645204826.csv
+Rice Lake Rgnl Carls,USA_WI_Rice.Lake.Rgnl.Carls.726467_2018.epw,45.42,-91.77,residential,72646754909.csv
+Green Bay A Straub,USA_WI_Green.Bay.A.Straub.726450_2018.epw,44.51,-88.12,residential,72645014898.csv
+Outagamie Co Rgnl,USA_WI_Outagamie.Co.Rgnl.726457_2018.epw,44.26,-88.52,residential,72645694855.csv
+Chippewa Valley Rgn,USA_WI_Chippewa.Valley.Rgn.726435_2018.epw,44.87,-91.49,residential,72643514991.csv
+Marshfield Muni,USA_WI_Marshfield.Muni.726574_2018.epw,44.64,-90.19,residential,72657494985.csv
+Madison Dane County,USA_WI_Madison.Dane.County.726410_2018.epw,43.14,-89.35,residential,72641014837.csv
+Dodge Co,USA_WI_Dodge.Co.726509_2018.epw,43.43,-88.7,residential,72650904898.csv
+Door Co Cherryland,USA_WI_Door.Co.Cherryland.726458_2018.epw,44.84,-87.42,residential,72645804824.csv
+Fond Du Lac Co,USA_WI_Fond.Du.Lac.Co.726506_2018.epw,43.77,-88.49,residential,72650604840.csv
+Boscobel,USA_WI_Boscobel.726438_2018.epw,43.16,-90.68,residential,72643894994.csv
+Monroe Muni,USA_WI_Monroe.Muni.726414_2018.epw,42.62,-89.58,residential,72641404873.csv
+Wittman Rgnl,USA_WI_Wittman.Rgnl.726456_2018.epw,43.98,-88.56,residential,72645694855.csv
+Spart Fort Mc Coy,USA_WI_Spart.Fort.Mc.Coy.726437_2018.epw,43.96,-90.73,residential,72643794940.csv
+Baraboo Wisc Dells,USA_WI_Baraboo.Wisc.Dells.726503_2018.epw,43.52,-89.77,residential,72650354833.csv
+Kenosha Rgnl,USA_WI_Kenosha.Rgnl.726505_2018.epw,42.6,-87.94,residential,72650504845.csv
+Manitowoc Co,USA_WI_Manitowoc.Co.726455_2018.epw,44.13,-87.67,residential,72645594897.csv
+Wausau Downtown,USA_WI_Wausau.Downtown.726463_2018.epw,44.93,-89.63,residential,72646314897.csv
+Clintonville Muni,USA_WI_Clintonville.Muni.726502_2018.epw,44.61,-88.73,residential,72650254832.csv
+Milwaukee Gen Mitc,USA_WI_Milwaukee.Gen.Mitc.726400_2018.epw,42.95,-87.9,residential,72640014839.csv
+West Bend Muni,USA_WI_West.Bend.Muni.726413_2018.epw,43.42,-88.12,residential,72641304875.csv
+L O Simenstad Muni,USA_WI_L.O.Simenstad.Muni.726418_2018.epw,45.31,-92.69,residential,72641854912.csv
+Stevens Point Muni,USA_WI_Stevens.Point.Muni.726426_2018.epw,44.55,-89.52,residential,72642604895.csv
+John H Batten,USA_WI_John.H.Batten.726424_2018.epw,42.76,-87.81,residential,72642494818.csv
+Southern Wisc Rgnl,USA_WI_Southern.Wisc.Rgnl.726415_2018.epw,42.62,-89.04,residential,72641404873.csv
+Sheboygan Co Mem,USA_WI_Sheboygan.Co.Mem.726425_2018.epw,43.77,-87.85,residential,72642504841.csv
+Waukesha Co,USA_WI_Waukesha.Co.726409_2018.epw,43.04,-88.23,residential,72640014839.csv
+J F Kennedy Memorial,USA_WI_J.F.Kennedy.Memorial.726419_2018.epw,46.55,-90.92,residential,72641994929.csv
+Richard I Bong,USA_WI_Richard.I.Bong.726427_2018.epw,46.69,-92.09,residential,72642754908.csv
+Langlade Co,USA_WI_Langlade.Co.726626_2018.epw,45.15,-89.1,residential,72662604864.csv
+Merrill Muni,USA_WI_Merrill.Muni.726449_2018.epw,45.2,-89.7,residential,72644904891.csv
+Rhinelander Oneida,USA_WI_Rhinelander.Oneida.727415_2018.epw,45.63,-89.47,residential,72741504803.csv
+Park Falls Muni,USA_WI_Park.Falls.Muni.727410_2018.epw,45.93,-90.45,residential,72646854913.csv
+Sawyer Co,USA_WI_Sawyer.Co.726508_2018.epw,46.03,-91.44,residential,72650894973.csv
+Taylor Co,USA_WI_Taylor.Co.726417_2018.epw,45.1,-90.3,residential,72641754911.csv
+Lakeland Noble F Le,USA_WI_Lakeland.Noble.F.Le.726404_2018.epw,45.93,-89.72,residential,72640404865.csv
+Eastern Wv Rgnl She,USA_WV_Eastern.Wv.Rgnl.She.724177_2018.epw,39.4,-77.98,residential,72417713734.csv
+Yeager,USA_WV_Yeager.724140_2018.epw,38.38,-81.59,residential,72414013866.csv
+Greenbrier Valley,USA_WV_Greenbrier.Valley.724127_2018.epw,37.86,-80.4,residential,72412753801.csv
+Elkins Randolph Cou,USA_WV_Elkins.Randolph.Cou.724170_2018.epw,38.89,-79.85,residential,72417013729.csv
+Harrison Marion Rgn,USA_WV_Harrison.Marion.Rgn.724175_2018.epw,39.3,-80.23,residential,72417503802.csv
+Beckley Raleigh Ct,USA_WV_Beckley.Raleigh.Ct.724120_2018.epw,37.8,-81.13,residential,72412003872.csv
+South Big Horn Co,USA_WY_South.Big.Horn.Co.726667_2018.epw,44.52,-108.08,residential,72666724048.csv
+Gillette Gillette C,USA_WY_Gillette.Gillette.C.726650_2018.epw,44.34,-105.54,residential,72665094023.csv
+Rawlins Municipal,USA_WY_Rawlins.Municipal.725745_2018.epw,41.81,-107.2,residential,72569024089.csv
+Converse Co,USA_WY_Converse.Co.725686_2018.epw,42.8,-105.39,residential,72568694057.csv
+Riverton,USA_WY_Riverton.726720_2018.epw,43.06,-108.46,residential,72672024061.csv
+Worland Muni,USA_WY_Worland.Muni.726665_2018.epw,43.97,-107.95,residential,72666524062.csv
+Johnson Co,USA_WY_Johnson.Co.726654_2018.epw,44.38,-106.72,residential,72665494054.csv
+Cheyenne Warren Afb,USA_WY_Cheyenne.Warren.Afb.725640_2018.epw,41.16,-104.81,residential,72564024018.csv
+Casper Natrona Coun,USA_WY_Casper.Natrona.Coun.725690_2018.epw,42.9,-106.47,residential,72569024089.csv
+Rock Springs Sweetw,USA_WY_Rock.Springs.Sweetw.725744_2018.epw,41.59,-109.07,residential,72574424027.csv
+Big Piney Amos,USA_WY_Big.Piney.Amos.726710_2018.epw,42.58,-110.11,residential,72671024164.csv
+Jackson Hole,USA_WY_Jackson.Hole.725776_2018.epw,43.61,-110.73,residential,72036904135.csv
+Sand Point ,USA_AK_Sand.Point.703165_2018.epw,55.319,-160.521,commercial,70316525617.csv
+St Paul Islands ,USA_AK_St.Paul.Islands.703080_2018.epw,57.155,-170.223,commercial,70308025713.csv
+Seward ,USA_AK_Seward.702770_2018.epw,60.129,-149.418,commercial,70277026438.csv
+Cape Newenham Afs ,USA_AK_Cape.Newenham.Afs.703050_2018.epw,58.65,-162.067,commercial,70305025623.csv
+King Salmon ,USA_AK_King.Salmon.703260_2018.epw,58.683,-156.656,commercial,70326025503.csv
+Dillingham Muni ,USA_AK_Dillingham.Muni.703210_2018.epw,59.05,-158.517,commercial,70321025513.csv
+Juneau ,USA_AK_Juneau.703810_2018.epw,58.354,-134.556,commercial,70381025309.csv
+Ketchikan Intl ,USA_AK_Ketchikan.Intl.703950_2018.epw,55.359,-131.722,commercial,70395025325.csv
+Kodiak ,USA_AK_Kodiak.703500_2018.epw,57.751,-152.488,commercial,70350025501.csv
+Iliamna Iliamna Air ,USA_AK_Iliamna.Iliamna.Air.703400_2018.epw,59.749,-154.909,commercial,70340025506.csv
+Sitka ,USA_AK_Sitka.703710_2018.epw,57.047,-135.367,commercial,70371025333.csv
+Middleton Island ,USA_AK_Middleton.Island.703430_2018.epw,59.433,-146.333,commercial,70343025402.csv
+Phoenix Deer Valley,USA_AZ_Phoenix.Deer.Valley.722784_2018.epw,33.69,-112.08,commercial,72278403184.csv
+Oakland Metrop Oak,USA_CA_Oakland.Metrop.Oak.724930_2018.epw,37.76,-122.22,commercial,72493023230.csv
+Lemoore Nas,USA_CA_Lemoore.Nas.747020_2018.epw,36.33,-119.95,commercial,74702023110.csv
+Lancaster Fox Field,USA_CA_Lancaster.Fox.Field.723816_2018.epw,34.74,-118.22,commercial,72381603159.csv
+Castle Afb Merced,USA_CA_Castle.Afb.Merced.724810_2018.epw,37.37,-120.57,commercial,72481523257.csv
+Fullerton Municipal,USA_CA_Fullerton.Municipal.722976_2018.epw,33.87,-117.98,commercial,72297603166.csv
+Riverside Muni,USA_CA_Riverside.Muni.722869_2018.epw,33.95,-117.44,commercial,72286903171.csv
+Barstow Daggett,USA_CA_Barstow.Daggett.723815_2018.epw,34.85,-116.79,commercial,72381523161.csv
+Camp Pendleton Mcas,USA_CA_Camp.Pendleton.Mcas.722926_2018.epw,33.3,-117.35,commercial,72292603154.csv
+Paso Robles Muni,USA_CA_Paso.Robles.Muni.723965_2018.epw,35.67,-120.63,commercial,72396593209.csv
+Santa Maria Public,USA_CA_Santa.Maria.Public.723940_2018.epw,34.92,-120.47,commercial,72394023273.csv
+Mountain View Sunn,USA_CA_Mountain.View.Sunn.745090_2018.epw,37.42,-122.05,commercial,74509023244.csv
+Nut Tree,USA_CA_Nut.Tree.724828_2018.epw,38.38,-121.96,commercial,72482893241.csv
+Hartford Bradley In,USA_CT_Hartford.Bradley.In.725080_2018.epw,41.94,-72.68,commercial,72508014740.csv
+Pompano Beach Airpar,USA_FL_Pompano.Beach.Airpar.722049_2018.epw,26.25,-80.11,commercial,72204992805.csv
+Opa Locka,USA_FL_Opa.Locka.722024_2018.epw,25.91,-80.28,commercial,72202412882.csv
+Bob Sikes,USA_FL_Bob.Sikes.722215_2018.epw,30.78,-86.52,commercial,72221513884.csv
+Honolulu Intl,USA_HI_Honolulu.Intl.91182_2018.epw,21.324,-157.939,commercial,91182022521.csv
+Palwaukee Muni,USA_IL_Palwaukee.Muni.744665_2018.epw,42.12,-87.91,commercial,74466504838.csv
+Fort Madison Muni,USA_IA_Fort.Madison.Muni.725483_2018.epw,40.66,-91.32,commercial,72548304930.csv
+Ankeny Regional Arp,USA_IA_Ankeny.Regional.Arp.725466_2018.epw,41.69,-93.55,commercial,72546604938.csv
+Shreveport Downtown,USA_LA_Shreveport.Downtown.722484_2018.epw,32.54,-93.74,commercial,72248453905.csv
+Northern Aroostook,USA_ME_Northern.Aroostook.726083_2018.epw,47.29,-68.31,commercial,72608304836.csv
+Millinocket Muni,USA_ME_Millinocket.Muni.726196_2018.epw,45.65,-68.69,commercial,72619614610.csv
+Provincetown Muni,USA_MA_Provincetown.Muni.725073_2018.epw,42.07,-70.22,commercial,72507364708.csv
+East Milton,USA_MA_East.Milton.744907_2018.epw,42.21,-71.12,commercial,74490714753.csv
+Port Hope,USA_MI_Port.Hope.725386_2018.epw,44.02,-82.79,commercial,72538694898.csv
+Detroit City,USA_MI_Detroit.City.725375_2018.epw,42.41,-83.01,commercial,72537514822.csv
+Waskish Muni Airpt,USA_MN_Waskish.Muni.Airpt.727486_2018.epw,48.15,-94.52,commercial,72748604983.csv
+Longville Muni,USA_MN_Longville.Muni.727497_2018.epw,46.99,-94.2,commercial,72749704984.csv
+Grand Marais Cook Co,USA_MN_Grand.Marais.Cook.Co.727454_2018.epw,47.84,-90.37,commercial,72745404911.csv
+Bigfork,USA_MN_Bigfork.727468_2018.epw,47.78,-93.65,commercial,72746804928.csv
+Flag Island,USA_MN_Flag.Island.727467_2018.epw,49.32,-94.9,commercial,72746704926.csv
+Warroad Intl,USA_MN_Warroad.Intl.726548_2018.epw,48.94,-95.34,commercial,72654804971.csv
+Crane Lake Seaplane,USA_MN_Crane.Lake.Seaplane.727473_2018.epw,48.27,-92.48,commercial,72747394977.csv
+Nellis Afb,USA_NV_Nellis.Afb.723865_2018.epw,36.24,-115.03,commercial,74614023112.csv
+Jaffrey Arpt Silver,USA_NH_Jaffrey.Arpt.Silver.726163_2018.epw,42.81,-72,commercial,72616354770.csv
+Pease Intl Tradepor,USA_NH_Pease.Intl.Tradepor.726055_2018.epw,43.08,-70.82,commercial,72605504743.csv
+Mc Guire Afb,USA_NJ_Mc.Guire.Afb.724096_2018.epw,40.02,-74.58,commercial,72409614706.csv
+Artesia Muni,USA_NM_Artesia.Muni.722676_2018.epw,32.85,-104.47,commercial,72267603035.csv
+Holloman Afb,USA_NM_Holloman.Afb.747320_2018.epw,32.85,-106.1,commercial,74732023002.csv
+Montauk,USA_NY_Montauk.725014_2018.epw,41.07,-71.92,commercial,72501454780.csv
+Pearland Rgnl,USA_TX_Pearland.Rgnl.722427_2018.epw,29.52,-95.24,commercial,72242712975.csv
+Port Aransas,USA_TX_Port.Aransas.994110_2018.epw,27.83,-97.07,commercial,72200812995.csv
+Ephrata Municipal,USA_WA_Ephrata.Municipal.727826_2018.epw,47.3,-119.51,commercial,72790024141.csv
+Tacoma Narrows,USA_WA_Tacoma.Narrows.727938_2018.epw,47.27,-122.58,commercial,72793894274.csv
+Yellowstone Lake,USA_WY_Yellowstone.Lake.726664_2018.epw,44.54,-110.42,commercial,72666494173.csv
+Cold Bay,USA_AK_Cold.Bay.703160_2018.epw,55.206032,-162.724667,residential,70316025624.csv
+Dutch Harbor,USA_AK_Dutch.Harbor.704890_2018.epw,53.89574,-166.540577,residential,70489025616.csv
+Homer,USA_AK_Homer.703604_2018.epw,59.65178,-151.526337,residential,70341025507.csv
+Lake Co,USA_OR_Lake.Co.725976_2018.epw,42.17,-120.4,residential,72597694285.csv
+Arlington Muni,USA_WA_Arlington.Muni.727945_2018.epw,48.16,-122.15,residential,72794504205.csv
+Watertown Muni,USA_WI_Watertown.Muni.726464_2018.epw,43.17,-88.72,residential,72646454834.csv
